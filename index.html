@@ -614,6 +614,124 @@ button,.btn,.tab,.chip,.fab{-webkit-user-select:none;user-select:none;-webkit-to
 .relay-manual .btn{justify-self:start}
 .relay-err{margin-top:10px;color:var(--bad);font-size:14px;font-weight:600;line-height:1.4}
 
+/* ============ PERCORSO DI CRESCITA ============ */
+/* blocco in corso: stessa famiglia della lavagna di Oggi */
+.bcard{position:relative;overflow:hidden;background:var(--board);color:#fff;border-radius:22px;padding:18px 18px 16px;display:grid;gap:14px}
+.bcard .eyebrow{color:rgba(255,255,255,.74)}
+.bcard .k-lbl{color:var(--ball);letter-spacing:.12em}
+.bcard-t{font-family:var(--font-d);font-style:italic;font-weight:700;font-size:34px;line-height:.98;text-transform:uppercase;margin-top:4px;text-wrap:balance}
+.weeks{display:flex;align-items:center;gap:10px;margin-top:10px;font-family:var(--font-d);font-weight:700;font-size:14px;letter-spacing:.06em;text-transform:uppercase;color:rgba(255,255,255,.85)}
+.weeks-bar{display:flex;gap:4px;flex:none}
+.weeks-bar i{width:26px;height:7px;border-radius:4px;background:rgba(255,255,255,.22)}
+.weeks-bar i.done{background:var(--ball)}
+.weeks-bar i.now{background:linear-gradient(90deg,var(--ball) 50%,rgba(255,255,255,.22) 50%)}
+.bcard-goal{font-size:17px;line-height:1.35;font-weight:650;display:grid;gap:3px}
+.bcard-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.bcard-cell{display:grid;gap:4px;align-content:start;text-align:left;background:rgba(255,255,255,.1);border-radius:14px;padding:11px 12px;color:#fff}
+.bcard-cell b{font-size:16px;line-height:1.2}
+.bcard-p{font-size:13.5px;line-height:1.4;color:rgba(255,255,255,.88)}
+.bcard-if{font-size:15px;line-height:1.35;font-weight:650}
+.bcard-ev{display:grid;gap:6px;border-top:1px solid rgba(255,255,255,.2);padding-top:12px}
+.bcard-ev p{font-size:14px;line-height:1.4;color:rgba(255,255,255,.88)}
+.bcard-over{background:var(--ball);color:var(--ball-ink);border-radius:12px;padding:10px 12px;font-weight:650;font-size:14.5px;line-height:1.35}
+.bcard .estrow small{color:rgba(255,255,255,.75)}
+@media (max-width:360px){.bcard-grid{grid-template-columns:1fr}}
+.estrow{display:flex;flex-wrap:wrap;align-items:center;gap:6px}
+.estrow small{font-size:12.5px;color:var(--ink-3);margin-left:2px}
+.est{display:inline-grid;place-items:center;min-width:44px;height:28px;padding:0 7px;border-radius:8px;font-family:var(--font-d);font-weight:700;font-size:15px;font-variant-numeric:tabular-nums}
+.est.g{background:var(--good-bg);color:var(--good)}
+.est.m{background:var(--warn-bg);color:var(--warn)}
+.est.b{background:var(--bad-bg);color:var(--bad)}
+.bcard .est.g{background:var(--ball);color:var(--ball-ink)}
+.bcard .est.m{background:rgba(255,255,255,.9);color:#3a4a60}
+.bcard .est.b{background:#ffd6cf;color:#8f2418}
+.start-card{display:grid;gap:8px;border:2px solid var(--court)}
+.start-t{font-family:var(--font-d);font-style:italic;font-weight:700;font-size:30px;line-height:1;text-transform:uppercase}
+.start-why{font-weight:650;font-size:15.5px;line-height:1.4}
+.start-card .muted{font-size:14.5px;line-height:1.45}
+.start-card .btn-row{margin-top:4px}
+
+/* mappa delle tappe */
+.path{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.tp{position:relative;background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:12px 14px}
+.tp.now{border:2px solid var(--court)}
+.tp-h{display:grid;grid-template-columns:38px minmax(0,1fr) auto;gap:12px;align-items:center;width:100%;text-align:left}
+.tp-n{width:38px;height:38px;border-radius:12px;display:grid;place-items:center;font-family:var(--font-d);font-weight:700;font-size:22px;background:var(--surface-2);color:var(--ink-2)}
+.tp.now .tp-n{background:var(--court);color:#fff}
+.tp.done .tp-n{background:var(--good);color:#fff}
+.tp-tt b{display:block;font-size:16.5px;font-weight:750;line-height:1.2}
+.tp-tt small{display:block;font-size:13.5px;color:var(--ink-2);line-height:1.3;margin-top:1px}
+.tp-c{font-family:var(--font-d);font-weight:700;font-size:16px;color:var(--ink-3)}
+.tp-b{display:grid;gap:12px;margin-top:12px}
+.tp-d{font-size:14.5px;line-height:1.45;color:var(--ink-2)}
+.comps{display:grid;border-top:1px solid var(--line)}
+.comp{display:grid;grid-template-columns:12px minmax(0,1fr) auto;gap:10px;align-items:center;text-align:left;padding:11px 0;border-bottom:1px solid var(--line)}
+.comp-t b{display:block;font-size:15.5px;font-weight:700;line-height:1.25}
+.comp-t small{display:block;font-size:12.5px;color:var(--ink-3);line-height:1.3;margin-top:1px}
+.cdot{width:12px;height:12px;border-radius:50%;border:2px solid var(--line-2);background:transparent}
+.cdot.st-work{border-color:var(--warn);background:var(--warn-bg)}
+.cdot.st-ok{border-color:var(--court);background:var(--blue-bg)}
+.cdot.st-solid{border-color:var(--good);background:var(--good)}
+.stchip{display:inline-flex;align-items:center;height:22px;padding:0 7px;border-radius:6px;font-family:var(--font-d);font-weight:700;font-size:12.5px;letter-spacing:.06em;text-transform:uppercase;white-space:nowrap;background:var(--surface-2);color:var(--ink-3)}
+.stchip.st-work{background:var(--warn-bg);color:var(--warn)}
+.stchip.st-ok{background:var(--blue-bg);color:var(--accent-ink)}
+.stchip.st-solid{background:var(--good-bg);color:var(--good)}
+.tp-kpi{display:grid;grid-template-columns:1fr auto;gap:2px 12px;align-items:baseline;background:var(--surface-2);border-radius:12px;padding:10px 12px}
+.tp-kpi b{font-family:var(--font-d);font-size:20px;font-weight:700}
+.tp-kpi small{grid-column:1/-1;font-size:12.5px;color:var(--ink-2)}
+.tp-kpi.ok b{color:var(--good)}
+.tp-kpi.no b{color:var(--warn)}
+
+/* scheda della competenza */
+.evid{display:grid;gap:8px;margin-top:16px}
+.evid p{font-size:15px;line-height:1.45}
+.evid p.faint{font-size:13.5px}
+.levels{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:8px}
+.levels li{display:grid;grid-template-columns:32px minmax(0,1fr);gap:10px;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:11px 12px}
+.levels li.on{border:2px solid var(--court)}
+.levels b{font-size:15.5px}
+.levels p{font-size:14.5px;line-height:1.45;color:var(--ink-2);margin-top:3px}
+.lv-n{width:32px;height:32px;border-radius:10px;display:grid;place-items:center;background:var(--surface-2);font-family:var(--font-d);font-weight:700;font-size:18px}
+.levels li.on .lv-n{background:var(--court);color:#fff}
+.lv-set{padding:0;min-height:30px;margin-top:4px}
+.decl{display:grid;gap:10px;margin-top:26px}
+.decl p{font-size:14px;line-height:1.4;margin-top:3px}
+.decl .btn{justify-self:start}
+
+/* scelte nei moduli del percorso */
+.pick{display:grid;gap:4px;width:100%;text-align:left;background:var(--surface);border:1.5px solid var(--line-2);border-radius:14px;padding:12px 14px}
+.pick.on{border:2px solid var(--court);background:var(--blue-bg)}
+.pick-t{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.pick-t b{font-size:16px;font-weight:750}
+.pick small{font-size:13.5px;line-height:1.4;color:var(--ink-2)}
+.pick-plan{font-size:15px;line-height:1.4;font-weight:600}
+.sheet-h1{font-family:var(--font-d);font-style:italic;font-weight:700;font-size:32px;line-height:1;text-transform:uppercase;margin-top:6px}
+
+/* moduli di partita e lezione */
+.focus-card{display:grid;gap:10px;margin-bottom:18px;border:2px solid var(--court)}
+.focus-card .k-lbl{color:var(--accent-ink)}
+.focus-q{font-size:15px;font-weight:700;color:var(--ink);line-height:1.35}
+.focus-lv b{font-size:15.5px}
+.focus-lv p{font-size:14px;line-height:1.45;color:var(--ink-2);margin-top:3px}
+.focus-card .chip{flex-direction:column;gap:0;min-height:44px;padding:4px 13px;justify-content:center}
+.focus-card .chip small{font-size:10.5px}
+
+/* Oggi */
+.board-block{display:inline-flex;align-items:center;gap:6px;margin-top:10px;height:30px;padding:0 6px 0 11px;border-radius:9px;background:rgba(255,255,255,.14);color:#fff;font-weight:650;font-size:13.5px}
+.board-block .ico{width:16px;height:16px}
+.nudge{display:grid;grid-template-columns:40px minmax(0,1fr) 20px;gap:12px;align-items:center;width:100%;text-align:left;margin-top:14px;border:1.5px dashed var(--court)}
+.nudge-ic{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;background:var(--blue-bg);color:var(--accent-ink)}
+.nudge b{display:block;font-size:15.5px;line-height:1.25}
+.nudge small{display:block;font-size:13.5px;color:var(--ink-2);line-height:1.35;margin-top:2px}
+
+/* il metodo */
+.method-loop{margin-top:14px}
+.method{border-top:1px solid var(--line);margin-top:22px}
+.method h2{margin-top:18px}
+.method-app{font-size:15px;line-height:1.45;margin-top:8px;background:var(--surface-2);border-radius:12px;padding:10px 12px}
+.method-src{font-size:13px;line-height:1.45;color:var(--ink-3);margin-top:8px}
+.method-src a{color:var(--accent-ink);text-decoration:underline;text-underline-offset:2px}
+
 </style>
 </head>
 <body>
@@ -910,15 +1028,6 @@ const FUND = [
 ];
 const TARGETS = Object.fromEntries(FUND.map(f => [f.id, f.target]));
 
-const PHASES = [
-  { n: 1, t: 'Uscire dalla stagnazione', s: 'Mesi 1–3 · Tattica e posizionamento',
-    f: [['Tattica', 'Le tre posizioni base: rete, metà campo, fondo. Sapere sempre dove stare dopo ogni colpo.'], ['Tecnica', 'Volée continua: racchetta davanti e polso fermo, come un muro.'], ['Lettura', 'Guardare la racchetta avversaria prima del colpo e muoversi in anticipo.'], ['Testa', 'Routine prima del punto: un respiro e la posizione di attesa. Un automatismo alla volta.']] },
-  { n: 2, t: 'Mettere pressione in partita', s: 'Mesi 4–7 · Coppia e gestione del punto',
-    f: [['Tattica', 'Schemi fissi con il compagno: chi copre cosa, come vi muovete, come si costruisce il punto verso la rete.'], ['Tecnica', 'Bandeja: controllo di direzione e altezza per restare a rete.'], ['Lettura', 'Riconoscere le abitudini degli avversari: di solito bastano due o tre game.'], ['Testa', 'Reset dopo il punto perso, così l’errore resta dov’è.']] },
-  { n: 3, t: 'Diventare affidabile nei tornei', s: 'Mesi 8–12 · Tattica avanzata, fisico, solidità',
-    f: [['Tattica', 'Cambiare ritmo e direzione apposta: usare il lob per riprendere la rete e costruire il punto.'], ['Tecnica', 'Víbora: colpo aereo aggressivo che lascia un rimbalzo scomodo.'], ['Lettura', 'Cambiare piano durante la partita, anche dopo il primo set.'], ['Testa', 'Tie-break e momenti chiave: rallentare e pensare alla prossima palla.']] },
-];
-
 const DRILL_ASK = {
   'servizio': 'servizio al vetro e sulla T con salita a rete, più risposte lente ai piedi di chi sale',
   'fondo': 'colpi da fondo lenti e profondi al centro, con il lob pronto quando serve',
@@ -1072,17 +1181,17 @@ const splitSentences = t => (t || '').replace(/([.!?;])\s+/g, '$1\n').split(/\n+
 const relDay = s => { const n = daysBetween(todayISO(), s); if (n === 0) return 'oggi'; if (n === 1) return 'domani'; if (n === -1) return 'ieri'; return fmtLong(s); };
 
 /* ================= STORE: tutto sul telefono ================= */
-const APP_VERSION = '3.0';
+const APP_VERSION = '3.1';
 const LS_DATA = 'padelLab.app.v1';
 const LS_PENDING = 'padelLab.app.pending.v1';
-const COLS = ['entries', 'points', 'cards', 'assessments'];
+const COLS = ['entries', 'points', 'cards', 'assessments', 'blocks'];
 function lsGet(k) { try { const s = localStorage.getItem(k); return s ? JSON.parse(s) : null; } catch (e) { return null; } }
 function lsSet(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); return true; } catch (e) { return false; } }
 function lsDel(k) { try { localStorage.removeItem(k); } catch (e) { } }
 
 const S = {
   mode: 'local',
-  entries: {}, points: {}, cards: {}, assessments: {},
+  entries: {}, points: {}, cards: {}, assessments: {}, blocks: {},
   settings: deep(DEFAULT_SETTINGS),
   srs: { items: {}, intro: { date: '', count: 0 } },
   hadCache: false, provisional: false,
@@ -1105,7 +1214,7 @@ function applyData(obj) {
   S.srs = { items: { ...(srs && srs.items || {}) }, intro: (srs && srs.intro) || { date: '', count: 0 } };
 }
 function snapshotData() {
-  return { entries: S.entries, points: S.points, cards: S.cards, assessments: S.assessments, settings: S.settings, srs: S.srs };
+  return { entries: S.entries, points: S.points, cards: S.cards, assessments: S.assessments, blocks: S.blocks, settings: S.settings, srs: S.srs };
 }
 function persist() {
   if (!lsSet(LS_DATA, { app: 'Padel Lab', v: 1, savedAt: nowISO(), ...snapshotData() })) {
@@ -1602,6 +1711,12 @@ function matchLine(m, i) {
   const story = [m.perceived, m.recurring && ('Errore che è tornato: ' + m.recurring), m.good && ('Cosa ha funzionato: ' + m.good)].filter(Boolean).join(' ');
   return parts.join(' · ') + (story ? `\n   Racconto: ${trimTo(story, 700)}` : '');
 }
+function pathPromptLine() {
+  const b = activeBlock();
+  if (!b) return '';
+  const c = COMP_BY_ID[b.comp];
+  return `\nPERCORSO: da ${blockWeek(b)} ${blockWeek(b) === 1 ? 'settimana' : 'settimane'} lavora su «${c.name}» (obiettivo: ${b.goal}). Se le partite lo giustificano, collega l'intenzione a questo focus.\n`;
+}
 function buildInsightPrompt(matches) {
   const list = matches.slice(0, 10).reverse();
   return `Sei un allenatore di padel. Qui sotto trovi le ultime ${list.length} partite raccontate da un giocatore amatoriale di livello intermedio, dalla più vecchia alla più recente, con le aree che ha segnato come andate bene o da sistemare.
@@ -1613,7 +1728,7 @@ Aree (usa gli id): ${MATCH_AREAS.map(a => `${a.id} = ${a.label.toLowerCase()}`).
 
 PARTITE
 ${list.map(matchLine).join('\n')}
-
+${pathPromptLine()}
 Rispondi solo con un oggetto JSON:
 {"summary":"2-3 frasi","improving":[{"area":"id","why":"una frase"}],"recurring":[{"area":"id","why":"una frase"}],"intention":"un'intenzione per la prossima partita, scritta come «Se succede questo, faccio quello»","intentionArea":"id"}`;
 }
@@ -1622,6 +1737,494 @@ function normInsight(r, n) {
   const items = arr => (Array.isArray(arr) ? arr : []).map(x => ({ area: areaId(x && x.area), why: trimTo(String((x && x.why) || ''), 220) })).filter(x => x.area).slice(0, 3);
   return { summary: trimTo(String(r.summary), 700), improving: items(r.improving), recurring: items(r.recurring), intention: trimTo(String(r.intention || ''), 140), intentionArea: areaId(r.intentionArea), at: todayISO(), n };
 }
+
+/* ---- path.js ---- */
+/* ================= PERCORSO DI CRESCITA ================= */
+/* Un focus alla volta, in blocchi di 4 settimane. Le competenze diventano solide
+   solo con prove dalle partite distribuite nel tempo (apprendimento, non prestazione del giorno). */
+
+const DRILL_LEVELS = [
+  { n: 1, name: 'Gesto', d: 'Palla facile e sempre uguale: costruisci il movimento.' },
+  { n: 2, name: 'Variazioni', d: 'Palle diverse per altezza, velocità e lato: il movimento si adatta.' },
+  { n: 3, name: 'Situazione', d: 'Palla viva e una scelta da fare, come in partita.' },
+  { n: 4, name: 'Gioco', d: 'Punti veri con una regola che premia il tuo focus, e un po’ di pressione.' },
+];
+/* stima dopo la partita: «su 10 volte, quante ti è riuscito?» */
+const EST_OPTS = [
+  { id: 0.2, label: '0–3' },
+  { id: 0.45, label: '4–5' },
+  { id: 0.65, label: '6–7' },
+  { id: 0.9, label: '8–10' },
+];
+const estLabel = v => { if (!isNum(v)) return ''; let best = EST_OPTS[0]; EST_OPTS.forEach(o => { if (Math.abs(o.id - v) < Math.abs(best.id - v)) best = o; }); return best.label; };
+/* com'è andato l'esercizio del blocco in lezione (challenge point) */
+const DRILL_RES = [
+  { id: 'alta', label: 'Facile', sub: '8 o più su 10' },
+  { id: 'giusta', label: 'Giusto', sub: 'tra 5 e 7' },
+  { id: 'bassa', label: 'Difficile', sub: 'meno di 5' },
+  { id: 'no', label: 'Non fatto', sub: 'oggi no' },
+];
+const DRILL_RES_BY = Object.fromEntries(DRILL_RES.map(r => [r.id, r]));
+
+const TAPPE = [
+  { n: 1, name: 'Fondamenta', title: 'Difendere senza regalare punti', kpi: 'uf',
+    d: 'Anche tra i professionisti quasi metà dei punti finisce con un errore gratuito. In questa tappa costruisci i colpi e le abitudini che te ne fanno regalare meno: bandeja, posizione con il compagno, uscita dal vetro, lob profondo e la routine dopo l’errore.' },
+  { n: 2, name: 'La rete', title: 'Prendere e tenere la rete', kpi: 'np',
+    d: 'Nel padel professionistico circa otto punti su dieci si vincono a rete. Qui impari a salirci al momento giusto, a restarci con volée ferme e a difenderti anche dalla doppia parete.' },
+  { n: 3, name: 'Il punto', title: 'Costruire il punto', kpi: 'adh',
+    d: 'Il servizio diventa il primo colpo del punto, scegli tra smash e bandeja e leggi dove sono gli avversari prima di colpire.' },
+  { n: 4, name: 'La gara', title: 'Giocare per vincere', kpi: null,
+    d: 'Colpi che prendono l’iniziativa, come víbora e bajada, e un piano per i punti che contano, anche in torneo.' },
+];
+
+const COMPS = [
+  /* ---------- Tappa 1 ---------- */
+  {
+    id: 'bandeja', t: 1, name: 'Bandeja', areas: ['bandeja'],
+    what: 'Sul lob che non puoi schiacciare colpisci di taglio, con la palla davanti alla spalla, e la mandi profonda e lenta verso il vetro avversario. Subito dopo rientri a rete.',
+    measure: 'Su 10 bandeje, quante sono arrivate profonde lasciandoti a rete?',
+    goal: 'Bandeja profonda in diagonale e subito un passo avanti verso la rete.',
+    ifthen: ['Se mi alzano un lob che non posso schiacciare, gioco la bandeja in diagonale e rientro', 'Se il lob mi passa sul rovescio, arretro di lato e gioco una bandeja lenta al centro'],
+    cues: ['Bandeja e rientro', 'Profonda e lenta'],
+    drills: [
+      'Lob facili e sempre uguali dal maestro: bandeja in diagonale verso un bersaglio vicino al vetro, poi un passo indietro e due avanti per rientrare.',
+      'Lob di altezza e profondità diverse, anche sul rovescio. Alterna diagonale e centro su indicazione del maestro.',
+      'Il maestro alterna lob e palle basse: scegli tu tra bandeja, volée o arretrare, e torni sempre in posizione di rete.',
+      'Punti che partono con voi a rete: il punto vale doppio se tenete la rete per tre colpi dopo una bandeja.',
+    ],
+    test: '10 lob dal maestro, 5 per lato: conta le bandeje che rimbalzano oltre la linea del servizio e arrivano al vetro senza dare una palla comoda.',
+    coach: 'Mi fai lavorare la bandeja su lob diversi, anche sul rovescio, guardando anche il rientro a rete?',
+    watch: ['Colpire troppo forte: la palla torna dal vetro e diventa comoda per loro', 'Restare fermi dopo il colpo invece di rientrare'],
+  },
+  {
+    id: 'coppia', t: 1, name: 'Posizione in coppia', areas: ['posizione'],
+    what: 'Tu e il compagno vi muovete come legati da una corda: avanti e indietro insieme, a tre o quattro metri di distanza. Chi è dalla parte della palla copre il lungolinea, l’altro chiude il centro.',
+    measure: 'Su 10 cambi di posizione (lob, salita, arretramento), quante volte vi siete mossi insieme?',
+    goal: 'Avanti e indietro insieme al compagno, alla stessa altezza.',
+    ifthen: ['Se il mio compagno arretra per un lob, arretro anch’io alla sua altezza', 'Se la palla va sul lato del compagno, mi sposto verso il centro'],
+    cues: ['Corda', 'Centro'],
+    drills: [
+      'Con palla lenta: il maestro dice «su» o «giù» e vi spostate insieme mantenendo la stessa distanza.',
+      'Il maestro alterna lob e palle basse: a ogni lob arretrate in due, a ogni palla facile salite in due.',
+      'Due contro due con lob a sorpresa sul compagno: tu ti adegui subito alla sua posizione.',
+      'Punti normali con una regola: se a fine punto siete uno avanti e uno dietro, il punto va agli avversari.',
+    ],
+    test: 'Riprendi 10 punti con il telefono appoggiato dietro il vetro e conta in quanti vi siete mossi insieme.',
+    coach: 'Durante i punti mi correggi anche la posizione rispetto al compagno?',
+    watch: ['Restare a rete da solo mentre il compagno è dietro', 'Lasciare aperto il centro'],
+  },
+  {
+    id: 'vetro', t: 1, name: 'Uscita dal vetro', areas: ['pareti', 'fondo'],
+    what: 'Quando la palla va sul vetro di fondo ti metti di lato, la lasci uscire e la rimandi di là con margine: alta sopra la rete, al centro o in lob.',
+    measure: 'Su 10 palle uscite dal vetro di fondo, quante ne hai rimandate di là senza regalare il punto?',
+    goal: 'Aspetto che la palla esca dal vetro e la rigioco al centro o in lob.',
+    ifthen: ['Se la palla va sul vetro di fondo, mi giro di lato, la lascio uscire e la rimando al centro', 'Se esce bassa dal vetro, alzo un lob invece di colpirla forte'],
+    cues: ['Lascia lavorare', 'Di lato al vetro'],
+    drills: [
+      'Il maestro lancia sul vetro di fondo palle sempre uguali: 10 uscite di dritto e 10 di rovescio verso il centro, oltre la rete.',
+      'Lanci con altezza e velocità diverse, alternando dritto e rovescio senza sapere quale arriva.',
+      'Palla viva: il maestro a rete gioca forte sul vetro; tu esci, rigiochi lob o palla al centro e recuperi la posizione.',
+      'Punti due contro due che iniziano con una palla sul vetro: vale doppio se vinci il punto dopo un’uscita pulita.',
+    ],
+    test: '10 palle lanciate sul vetro di fondo, 5 per lato: conta quante tornano di là alte sopra la rete e oltre la linea del servizio.',
+    coach: 'Possiamo fare uscite dal vetro con palle sempre più veloci, alternando dritto e rovescio?',
+    watch: ['Colpire prima che la palla esca dal vetro', 'Stare di fronte al vetro: mettiti di lato'],
+  },
+  {
+    id: 'lob', t: 1, name: 'Lob profondo', areas: ['lob'],
+    what: 'Quando sei dietro e loro sono a rete, il lob che supera il giocatore e cade vicino al loro vetro li costringe ad arretrare e ti dà il tempo di salire.',
+    measure: 'Su 10 lob, quanti sono stati profondi e hanno fatto arretrare gli avversari?',
+    goal: 'Lob alto in diagonale che cade oltre la linea del servizio.',
+    ifthen: ['Se sono dietro e loro sono a rete, alzo il lob in diagonale sopra il giocatore più vicino', 'Se il lob li fa arretrare, salgo a rete con il compagno'],
+    cues: ['Alto e profondo', 'Lob e su'],
+    drills: [
+      'Dal fondo, lob su palle lente e facili: obiettivo l’ultimo terzo del campo avversario, tra la linea del servizio e il vetro.',
+      'Palle a velocità e altezza diverse, anche dopo il vetro. Alterna lob in diagonale e lungolinea.',
+      'Il maestro a rete gioca volée vere: scegli tra lob e palla bassa in base a quanto è vicino alla rete.',
+      'Punti che iniziano con voi in difesa: vale doppio il punto vinto dopo aver ripreso la rete con un lob.',
+    ],
+    test: '10 lob da palle facili: conta quanti cadono oltre la linea del servizio avversaria senza uscire.',
+    coach: 'Lavoriamo il lob da palle difficili, comprese quelle che escono dal vetro?',
+    watch: ['Lob corto: diventa uno smash facile per loro', 'Restare dietro dopo un buon lob invece di salire'],
+  },
+  {
+    id: 'reset', t: 1, name: 'Ripartire dopo l’errore', areas: ['testa'],
+    what: 'Tra un punto e l’altro hai una routine breve (spalle alla rete, un respiro lungo, la parola chiave) che ti fa giocare il punto successivo senza portarti dietro l’errore.',
+    measure: 'Dopo 10 errori, quante volte hai fatto la routine e giocato il punto dopo con calma?',
+    goal: 'Dopo ogni errore: spalle alla rete, un respiro lungo, la parola chiave.',
+    ifthen: ['Se sbaglio, giro le spalle alla rete, sistemo le corde e faccio un respiro lungo', 'Se perdo due punti di fila, al punto dopo gioco al centro e alto'],
+    cues: ['Respira', 'Prossima palla'],
+    drills: [
+      'In lezione, dopo ogni errore fai la routine completa, anche negli esercizi.',
+      'Esercizi a punteggio con una piccola posta, per esempio chi perde raccoglie le palle.',
+      'Punti che iniziano sul 30-40 contro di te.',
+      'Set con tie-break: routine a ogni punto, anche quelli vinti.',
+    ],
+    test: 'Nella prossima partita conta su quanti errori hai fatto la routine.',
+    coach: 'Possiamo chiudere la lezione con punti a punteggio, così mi alleno a ripartire?',
+    watch: ['Rigiocare l’errore nella testa durante il punto dopo', 'Cercare subito il colpo che rimedia'],
+  },
+  /* ---------- Tappa 2 ---------- */
+  {
+    id: 'volee', t: 2, name: 'Volée di controllo', areas: ['volee'],
+    what: 'A rete giochi volée ferme e precise: profonde verso il vetro o lente ai piedi di chi sale. Il punto lo chiudi quando arriva la palla giusta.',
+    measure: 'Su 10 volée, quante sono finite profonde o ai piedi, senza errore?',
+    goal: 'Volée ferma: profonda al centro o lenta ai piedi.',
+    ifthen: ['Se la palla arriva sotto il livello della rete, gioco una volée lenta ai piedi', 'Se arriva alta e lenta, gioco una volée profonda al centro'],
+    cues: ['Muro', 'Racchetta davanti'],
+    drills: [
+      'Volée da palle facili, di dritto e di rovescio, verso bersagli vicino al vetro.',
+      'Palle alte e basse mescolate, a velocità diverse; il maestro chiama il bersaglio mentre la palla arriva.',
+      'Voi due a rete contro il maestro dal fondo, che alterna passanti e lob: volée e rientro in posizione.',
+      'Punti a rete con una regola: niente colpi vincenti nei primi tre scambi, vince chi sbaglia meno.',
+    ],
+    test: '20 volée da palle varie: conta quante finiscono oltre la linea del servizio o ai piedi.',
+    coach: 'Mi fai giocare volée su palle basse e alte mescolate, controllando dove le metto?',
+    watch: ['Caricare il colpo: a rete serve un movimento corto', 'Cercare il vincente su palle basse'],
+  },
+  {
+    id: 'salita', t: 2, name: 'Salire a rete', areas: ['salita'],
+    what: 'Dopo un lob profondo o una chiquita ai piedi salite insieme e vi fermate in posizione prima che l’avversario colpisca.',
+    measure: 'Su 10 occasioni per salire, quante volte sei arrivato a rete fermo e pronto?',
+    goal: 'Dopo un lob profondo o una chiquita ai piedi salgo con il compagno e mi fermo prima del colpo avversario.',
+    ifthen: ['Se il mio lob li fa arretrare, salgo con il compagno fino alla posizione di volée', 'Se loro sono a rete e la palla è bassa, gioco una chiquita lenta ai piedi e salgo'],
+    cues: ['Insieme', 'Fermo al colpo'],
+    drills: [
+      'Lob o chiquita da palla facile, poi salita e un piccolo saltello quando il maestro colpisce.',
+      'Palle diverse: scegli tu tra lob e chiquita in base alla palla, poi sali.',
+      'Voi dal fondo contro due a rete: obiettivo riprendere la rete entro tre colpi.',
+      'Punti che partono con voi dietro: vale doppio il punto vinto dopo aver ripreso la rete.',
+    ],
+    test: '10 situazioni dal fondo con il maestro a rete: conta quante volte arrivi a rete fermo prima del suo colpo.',
+    coach: 'Facciamo situazioni in cui devo decidere quando salire, dopo il lob o dopo la chiquita?',
+    watch: ['Salire dopo un lob corto', 'Arrivare correndo mentre l’avversario colpisce'],
+  },
+  {
+    id: 'angolo', t: 2, name: 'Doppia parete', areas: ['pareti'], kw: ['angolo', 'doppia parete', 'doppia', 'due pareti', 'due vetri'],
+    what: 'Quando la palla tocca il vetro di fondo e quello laterale, aspetti che finisca entrambi i rimbalzi e la rimandi alta e profonda, senza cercare il colpo pulito.',
+    measure: 'Su 10 palle d’angolo, quante ne hai rimandate di là senza regalare il punto?',
+    goal: 'Lascio finire i due rimbalzi e rimando un lob alto.',
+    ifthen: ['Se la palla va nell’angolo, la lascio uscire da tutti e due i vetri e alzo un lob', 'Se arriva troppo veloce, la rimando al centro con margine'],
+    cues: ['Due rimbalzi', 'Alto'],
+    drills: [
+      'Il maestro lancia nell’angolo sempre nello stesso modo: lasci finire i due rimbalzi e alzi un lob.',
+      'Lanci con angoli e velocità diversi, prima sul dritto, poi sul rovescio, poi mescolati.',
+      'Palla viva: il maestro attacca nell’angolo; tu esci e recuperi la posizione con il compagno.',
+      'Punti che iniziano con una palla nell’angolo: vale doppio se ne esci e il punto continua.',
+    ],
+    test: '10 palle nell’angolo, 5 per lato: conta quante tornano alte oltre la rete.',
+    coach: 'Possiamo allenare le palle d’angolo, prima lente e poi più veloci?',
+    watch: ['Colpire dopo il primo rimbalzo', 'Cercare il vincente da una posizione difficile'],
+  },
+  /* ---------- Tappa 3 ---------- */
+  {
+    id: 'servizio', t: 3, name: 'Servizio e risposta', areas: ['servizio'],
+    what: 'Servi con margine verso il vetro laterale o il centro e sali a rete. In risposta rimetti la palla bassa ai piedi di chi sale, oppure alzi un lob.',
+    measure: 'Su 10 servizi e risposte, quanti sono andati come volevi?',
+    goal: 'Servizio con margine e salita; in risposta palla lenta ai piedi o lob.',
+    ifthen: ['Se servo, punto al vetro laterale con margine e salgo subito', 'Se chi serve sale a rete, rispondo lento ai suoi piedi'],
+    cues: ['Servi e sali', 'Lenta ai piedi'],
+    drills: [
+      'Serie da 10 servizi verso un bersaglio vicino al vetro laterale o al centro, con il secondo servizio uguale al primo.',
+      'Bersagli e lati diversi; in risposta il maestro serve a velocità diverse.',
+      'Servizio, salita e prima volée; in risposta: risposta e recupero della posizione.',
+      'Game con un solo servizio a disposizione: chi risponde vince doppio se costringe a una volée bassa.',
+    ],
+    test: '10 servizi: conta quanti entrano e superano la metà del rettangolo verso il vetro.',
+    coach: 'Possiamo dedicare dieci minuti a servizio e risposta con salita a rete?',
+    watch: ['Doppio fallo per un secondo servizio troppo forte', 'Risposta alta che regala la volée'],
+  },
+  {
+    id: 'smash', t: 3, name: 'Smash: quando e dove', areas: ['smash'],
+    what: 'Schiacci solo la palla che ti arriva davanti e comoda; sulle altre giochi la bandeja. Quando schiacci, scegli prima la zona: piedi, vetro laterale o centro.',
+    measure: 'Su 10 palle alte, quante volte hai scelto il colpo giusto e l’hai eseguito bene?',
+    goal: 'Smash solo sulla palla comoda, sulle altre bandeja.',
+    ifthen: ['Se la palla mi passa sopra la testa, gioco la bandeja', 'Se è davanti e comoda, schiaccio verso una zona scelta prima'],
+    cues: ['Solo palla comoda', 'Zona prima'],
+    drills: [
+      'Lob comodi: smash verso una zona fissa, poi rientro in posizione.',
+      'Lob di altezza diversa: prima di colpire dici ad alta voce «smash» o «bandeja».',
+      'In punti veri il maestro alterna lob corti e profondi: scegli, colpisci e rientri.',
+      'Punti in cui uno smash sbagliato vale doppio per gli avversari.',
+    ],
+    test: '10 lob misti: conta le scelte giuste eseguite bene, cioè smash vincenti o bandeje profonde.',
+    coach: 'Mi alzi lob misti così mi alleno a scegliere tra smash e bandeja?',
+    watch: ['Schiacciare palle troppo arretrate', 'Smash al centro del campo, dove arrivano tutti'],
+  },
+  {
+    id: 'lettura', t: 3, name: 'Leggere e scegliere', areas: ['scelte'],
+    what: 'Prima di colpire guardi dove sono gli avversari e scegli con un motivo: al centro quando sei in difficoltà, ai piedi di chi sale, lob quando sono troppo vicini alla rete.',
+    measure: 'Su 10 colpi importanti, quante volte hai scelto la direzione con un motivo chiaro?',
+    goal: 'Guardo gli avversari prima di colpire e scelgo tra centro, piedi e lob.',
+    ifthen: ['Se sono in difficoltà, gioco al centro e alto', 'Se un avversario sta salendo, gioco ai suoi piedi'],
+    cues: ['Guarda e scegli', 'Centro'],
+    drills: [
+      'Prima di ogni palla il maestro dichiara la situazione («sono a rete», «sono dietro») e tu scegli il colpo adatto.',
+      'Il maestro si sposta mentre la palla arriva: lo guardi e scegli la direzione.',
+      'Due contro due: prima di colpire dici «centro», «piedi» o «lob».',
+      'Punti normali: vale doppio il punto vinto con una scelta dichiarata prima.',
+    ],
+    test: 'Rivedi 10 punti ripresi con il telefono: conta le scelte che rifaresti.',
+    coach: 'Durante i punti puoi fermarci e chiedermi perché ho scelto quella direzione?',
+    watch: ['Colpire senza guardare gli avversari', 'Cercare l’angolo quando sei in difficoltà'],
+    extra: 'Dieci minuti a settimana: guarda un video di padel professionistico, metti in pausa sull’impatto e prova a dire dove andrà la palla e dove ti metteresti. Gli esperti si distinguono proprio per questa lettura anticipata; quanto l’allenamento al video passi al campo è ancora poco studiato.',
+  },
+  /* ---------- Tappa 4 ---------- */
+  {
+    id: 'vibora', t: 4, name: 'Víbora', areas: ['smash', 'bandeja'], kw: ['vibora'],
+    what: 'Colpo sopra la testa con più taglio laterale e più velocità della bandeja, verso il vetro laterale avversario: la usi per mettere pressione quando la palla lo permette.',
+    measure: 'Su 10 víbore, quante hanno messo in difficoltà gli avversari lasciandoti a rete?',
+    goal: 'Víbora verso il vetro laterale solo sul lob a mezza altezza, poi rientro.',
+    ifthen: ['Se il lob è a mezza altezza sul lato del dritto, gioco la víbora verso il vetro laterale e rientro', 'Se il lob è profondo, torno alla bandeja'],
+    cues: ['Taglio e vetro', 'Rientra'],
+    drills: [
+      'Lob facili sul lato del dritto: víbora verso il vetro laterale.',
+      'Lob variati: il maestro chiama «bandeja» o «víbora» mentre la palla sale.',
+      'Punti veri: scegli tu quando usarla.',
+      'Punti a rete: vale doppio se lo vincete entro due colpi dopo una víbora.',
+    ],
+    test: '10 lob: conta le víbore che toccano il vetro laterale dopo il rimbalzo senza uscire.',
+    coach: 'Quando la bandeja ti sembra pronta, mi insegni la víbora?',
+    watch: ['Usarla su lob troppo profondi', 'Colpire piatto: senza taglio la palla torna comoda'],
+  },
+  {
+    id: 'bajada', t: 4, name: 'Bajada', areas: ['pareti'], kw: ['bajada'],
+    what: 'Quando un lob rimbalza e torna alto dal vetro di fondo, lo attacchi dall’alto verso i piedi o il vetro avversario e riparti all’attacco.',
+    measure: 'Su 10 lob tornati alti dal vetro, quante bajade sono riuscite?',
+    goal: 'Sul lob che torna alto dal vetro attacco e salgo.',
+    ifthen: ['Se il lob torna alto dal vetro di fondo, gioco la bajada e salgo', 'Se torna basso, alzo di nuovo il lob'],
+    cues: ['Aspetta e attacca', 'Su'],
+    drills: [
+      'Lob del maestro che torna dal vetro: bajada verso i piedi.',
+      'Palle di altezza diversa: scegli tra bajada e lob.',
+      'Punti in cui gli avversari alzano spesso lob: attacca quando la palla torna alta.',
+      'Vale doppio il punto vinto con una bajada.',
+    ],
+    test: '10 lob che tornano dal vetro: conta le bajade dentro e basse.',
+    coach: 'Mi insegni la bajada sui lob che tornano dal vetro?',
+    watch: ['Colpire troppo vicino al vetro', 'Attaccare palle che tornano basse'],
+  },
+  {
+    id: 'pressione', t: 4, name: 'Punti importanti', areas: ['testa', 'scelte'], kw: ['tie-break', 'tiebreak', 'tie break', 'punto d', 'punto decisivo', 'punti importanti', 'vantaggi', 'set point', 'match point', 'torneo'],
+    what: 'Nei punti che contano (30-30, vantaggi, punto d’oro, tie-break) giochi le percentuali: servizio sicuro, palla al centro, i colpi che conosci meglio.',
+    measure: 'Su 10 punti importanti, quante volte hai giocato il colpo sicuro che avevi deciso?',
+    goal: 'Sui punti importanti: servizio sicuro e palla al centro.',
+    ifthen: ['Se si gioca un punto importante, servo con margine e gioco al centro', 'Se sono teso, rallento la routine prima del punto'],
+    cues: ['Percentuali', 'Centro'],
+    drills: [
+      'Esercizi a punteggio in cui l’ultimo punto vale doppio.',
+      'Game con punto d’oro sul 40-40.',
+      'Set brevi con le regole dei tornei.',
+      'Partite di allenamento con avversari nuovi o tornei amatoriali.',
+    ],
+    test: 'Nel primo torneo o in una partita importante, segna come è andato il piano sui punti decisivi.',
+    coach: 'Possiamo allenare situazioni da punto d’oro e tie-break?',
+    watch: ['Cercare un colpo nuovo nel punto decisivo', 'Accelerare la routine quando sei teso'],
+  },
+];
+const COMP_BY_ID = Object.fromEntries(COMPS.map(c => [c.id, c]));
+/* a quale competenza va il segno di un'area, se il racconto non ne nomina una più specifica */
+const AREA_PRIMARY = { bandeja: 'bandeja', pareti: 'vetro', fondo: 'vetro', lob: 'lob', posizione: 'coppia', testa: 'reset', volee: 'volee', salita: 'salita', servizio: 'servizio', smash: 'smash', scelte: 'lettura' };
+const SECONDARY = COMPS.filter(c => c.kw && c.kw.length && !Object.values(AREA_PRIMARY).includes(c.id));
+
+const STATUS = {
+  nuova: { label: 'Da iniziare', cls: 'st-new', rank: 0 },
+  lavoro: { label: 'In costruzione', cls: 'st-work', rank: 1 },
+  regge: { label: 'Regge in partita', cls: 'st-ok', rank: 2 },
+  solida: { label: 'Solida', cls: 'st-solid', rank: 3 },
+};
+
+/* ---------- stato del percorso ---------- */
+function pathState() {
+  const p = S.settings.path || {};
+  return { tappa: clamp(+p.tappa || 1, 1, TAPPE.length), declared: p.declared || {} };
+}
+function setTappa(n) { const p = S.settings.path || {}; putSettings({ path: { ...p, tappa: clamp(n, 1, TAPPE.length) } }); }
+function setDeclared(id, on) {
+  const p = S.settings.path || {};
+  const declared = { ...(p.declared || {}) };
+  if (on) declared[id] = todayISO(); else delete declared[id];
+  putSettings({ path: { ...p, declared } });
+}
+function blocksAll() {
+  return Object.values(S.blocks || {}).filter(b => COMP_BY_ID[b.comp]).sort((a, b) => (a.start || '').localeCompare(b.start || '') || (a.createdAt || '').localeCompare(b.createdAt || ''));
+}
+function activeBlock() { return blocksAll().filter(b => b.status === 'active').pop() || null; }
+const blockEnd = b => addDaysISO(b.start, (b.weeks || 4) * 7 - 1);
+const blockLast = b => b.status === 'closed' && b.closedAt ? b.closedAt : blockEnd(b);
+function blockWeek(b) { return clamp(Math.floor(daysBetween(b.start, todayISO()) / 7) + 1, 1, b.weeks || 4); }
+const blockOver = b => b.status === 'active' && todayISO() > blockEnd(b);
+/* livello dell'esercizio: parte dal livello scelto e si adatta dopo ogni lezione */
+function blockLevel(b) {
+  if (!b) return 1;
+  let lv = clamp(+b.level || 1, 1, 4);
+  const since = b.levelSetAt || b.createdAt || '';
+  Object.values(S.entries).filter(e => e.kind === 'lesson' && e.drill && e.drill.block === b.id && (e.createdAt || '') > since)
+    .sort((x, y) => (x.date || '').localeCompare(y.date || '') || (x.createdAt || '').localeCompare(y.createdAt || ''))
+    .forEach(e => { if (e.drill.res === 'alta') lv = Math.min(4, lv + 1); else if (e.drill.res === 'bassa') lv = Math.max(1, lv - 1); });
+  return lv;
+}
+
+/* ---------- prove dalle partite ---------- */
+const matchStory = m => ' ' + normTxt([m.perceived, m.good, m.recurring, m.notes].filter(Boolean).join(' ')) + ' ';
+function pathEvidence(matches) {
+  const ev = Object.fromEntries(COMPS.map(c => [c.id, []]));
+  matches.forEach(m => {
+    const txt = matchStory(m);
+    Object.entries(matchMarks(m)).forEach(([area, v]) => {
+      const sec = SECONDARY.filter(c => c.areas.includes(area) && c.kw.some(k => txt.includes(k)));
+      const ids = sec.length ? sec.map(c => c.id) : (AREA_PRIMARY[area] ? [AREA_PRIMARY[area]] : []);
+      ids.forEach(id => ev[id].push({ date: m.date, v, src: 'mark', mid: m.id }));
+    });
+    if (m.focus && COMP_BY_ID[m.focus.comp] && isNum(m.focus.est)) {
+      const e = +m.focus.est;
+      ev[m.focus.comp].push({ date: m.date, v: e >= 0.6 ? 1 : e < 0.4 ? -1 : 0, est: e, src: 'focus', mid: m.id });
+    }
+    if (isNum(m.reset) && +m.reset > 0 && (+m.reset >= 4 || +m.reset <= 2)) ev.reset.push({ date: m.date, v: +m.reset >= 4 ? 1 : -1, src: 'reset', mid: m.id });
+  });
+  for (const k in ev) ev[k].sort((a, b) => (a.date || '').localeCompare(b.date || ''));
+  return ev;
+}
+function compStatus(c, ev, blocks, declared) {
+  const all = ev[c.id] || [];
+  const items = all.filter(x => x.v !== 0 && daysBetween(x.date, todayISO()) <= 180).slice(-8);
+  const g = items.filter(x => x.v > 0).length, b = items.filter(x => x.v < 0).length;
+  const goods = items.filter(x => x.v > 0);
+  const span = goods.length >= 2 ? daysBetween(goods[0].date, goods[goods.length - 1].date) : 0;
+  const recentBad = items.slice(-4).filter(x => x.v < 0).length;
+  const mine = blocks.filter(x => x.comp === c.id);
+  const active = mine.find(x => x.status === 'active') || null;
+  const okBlocks = mine.filter(x => x.status === 'closed' && x.outcome === 'ok');
+  const okClosed = okBlocks.length > 0;
+  const decl = !!declared[c.id];
+  /* dopo averla chiusa o segnata, contano solo le partite successive */
+  const marks = [okBlocks.length ? okBlocks[okBlocks.length - 1].closedAt : '', typeof declared[c.id] === 'string' ? declared[c.id] : ''].filter(Boolean).sort();
+  const since = marks.length ? marks[marks.length - 1] : '';
+  const badAfter = since ? items.filter(x => x.date > since).slice(-4).filter(x => x.v < 0).length : recentBad;
+  let st;
+  if (g >= 3 && b <= 1 && span >= 21 && recentBad < 2) st = 'solida';
+  else if ((okClosed || decl) && badAfter < 2) st = 'regge';
+  else if (g >= 2 && g > b) st = 'regge';
+  else if (active || mine.length || items.length) st = 'lavoro';
+  else st = 'nuova';
+  const after = since ? items.filter(x => x.date > since) : [];
+  return {
+    st, g, b, n: items.length, span, active, decl, okClosed, blocks: mine.length, since,
+    gAfter: after.filter(x => x.v > 0).length, bAfter: after.filter(x => x.v < 0).length,
+    regressed: (okClosed || decl) && badAfter >= 2,
+    ests: all.filter(x => x.src === 'focus').slice(-6),
+    lastDate: items.length ? items[items.length - 1].date : '',
+  };
+}
+const timesTxt = (g, b) => g && b ? `${g} ${g === 1 ? 'volta' : 'volte'} bene, ${b} da sistemare` : g ? `${g} ${g === 1 ? 'volta' : 'volte'} bene` : `${b} ${b === 1 ? 'volta' : 'volte'} da sistemare`;
+function evidenceText(s) {
+  if (s.since && (s.okClosed || s.decl) && s.st !== 'solida') {
+    const lbl = s.okClosed ? 'Chiusa' : 'Segnata';
+    return s.gAfter || s.bAfter ? `${lbl} il ${fmtShort(s.since)}, poi ${timesTxt(s.gAfter, s.bAfter)}` : `${lbl} il ${fmtShort(s.since)}: le prossime partite la confermano`;
+  }
+  if (!s.n) return s.decl ? 'Segnata da te: le partite la confermeranno' : 'Ancora nessuna prova dalle partite';
+  return `${timesTxt(s.g, s.b)}${s.lastDate ? ` · ultima il ${fmtShort(s.lastDate)}` : ''}`;
+}
+function pathOverview(d) {
+  const ev = pathEvidence(d.matches);
+  const blocks = blocksAll();
+  const { tappa, declared } = pathState();
+  const comps = Object.fromEntries(COMPS.map(c => [c.id, compStatus(c, ev, blocks, declared)]));
+  const tappe = TAPPE.map(t => {
+    const list = COMPS.filter(c => c.t === t.n);
+    const rk = list.map(c => STATUS[comps[c.id].st].rank);
+    const solid = rk.filter(r => r >= 3).length, ok = rk.filter(r => r >= 2).length;
+    return { ...t, list, solid, ok, total: list.length, done: ok === list.length };
+  });
+  return { ev, blocks, comps, tappe, tappa, current: tappe[tappa - 1], active: activeBlock() };
+}
+/* il prossimo focus: prima le lacune delle tappe già fatte, poi l'ordine della tappa, pesato dalle partite */
+function recommendFocus(ov, d) {
+  const recent = new Set(d.matches.slice(0, 6).map(m => m.id));
+  const it = S.settings.intention || {};
+  const intArea = it.text ? (areaId(it.area) || mentionedAreas(it.text)[0] || '') : '';
+  const out = [];
+  COMPS.forEach(c => {
+    const s = ov.comps[c.id];
+    if (c.t > ov.tappa) return;
+    if (ov.active && ov.active.comp === c.id) return;
+    if (s.st === 'solida' && !s.regressed) return;
+    if ((s.decl || s.okClosed) && !s.regressed) return;
+    const recentBad = (ov.ev[c.id] || []).filter(x => recent.has(x.mid) && x.v < 0).length;
+    const order = COMPS.filter(x => x.t === c.t).indexOf(c);
+    const onIntent = !ov.active && intArea && AREA_PRIMARY[intArea] === c.id;
+    const score = (c.t < ov.tappa ? 26 : 20) - order * 3 + recentBad * 5 + (s.regressed ? 8 : 0) - (s.st === 'regge' ? 6 : 0) + (onIntent ? 4 : 0);
+    let why;
+    if (s.regressed) why = 'L’avevi chiusa, ma nelle ultime partite è tornata da sistemare.';
+    else if (onIntent && recentBad < 2) why = 'È già la tua intenzione per le partite: un blocco la trasforma in abitudine.';
+    else if (recentBad >= 2) why = `Da sistemare in ${recentBad} delle ultime partite.`;
+    else if (recentBad === 1) why = 'Da sistemare nell’ultima partita in cui ne hai parlato.';
+    else if (c.t < ov.tappa) why = 'Della tappa precedente, ancora da consolidare.';
+    else if (s.st === 'regge') why = 'Regge già in partita: un blocco la rende solida.';
+    else why = order === 0 ? 'È la prima della tappa, quella con più effetto sui punti.' : 'È la prossima nell’ordine della tappa.';
+    out.push({ c, s, score, why });
+  });
+  return out.sort((a, b) => b.score - a.score).slice(0, 3);
+}
+function tappaKpi(t, d) {
+  const ms = d.matches;
+  if (t.kpi === 'uf') {
+    const v = ms.filter(m => isNum(m.unforced)).map(m => +m.unforced);
+    if (v.length < 4) return { label: 'Errori gratuiti in calo', value: '—', ok: null, note: 'Conta gli errori gratuiti in almeno quattro partite per vedere la tendenza.' };
+    const h = Math.min(5, Math.floor(v.length / 2));
+    const now = avg(v.slice(0, h)), before = avg(v.slice(h, h * 2));
+    return { label: 'Errori gratuiti in calo', value: `${num1(now)} a partita`, ok: now < before, note: `Nelle ${h} partite prima erano ${num1(before)}.` };
+  }
+  if (t.kpi === 'np') {
+    const v = ms.filter(m => isNum(m.netPct)).slice(0, 5).map(m => +m.netPct);
+    if (!v.length) return { label: 'Punti vinti a rete oltre il 50%', value: '—', ok: null, note: 'Stima a fine partita la percentuale di punti vinti a rete.' };
+    const a = avg(v);
+    return { label: 'Punti vinti a rete oltre il 50%', value: `${Math.round(a)}%`, ok: a >= 50, note: `Media delle ultime ${v.length} ${v.length === 1 ? 'partita' : 'partite'}.` };
+  }
+  if (t.kpi === 'adh') {
+    const k = kpis(ms);
+    if (k.adh == null) return { label: 'Intenzione rispettata 6 volte su 10', value: '—', ok: null, note: 'Dopo ogni partita segna se hai rispettato l’intenzione.' };
+    return { label: 'Intenzione rispettata 6 volte su 10', value: `${Math.round(k.adh * 100)}%`, ok: k.adh >= 0.6, note: `Ultime ${k.adhN} partite con l’intenzione valutata.` };
+  }
+  return null;
+}
+
+/* ---------- blocchi ---------- */
+function blockStats(b, d, ev) {
+  const to = blockLast(b);
+  const ms = d.matches.filter(m => m.date >= b.start && m.date <= to);
+  const ests = ms.filter(m => m.focus && m.focus.comp === b.comp && isNum(m.focus.est)).map(m => ({ date: m.date, est: +m.focus.est, id: m.id })).reverse();
+  const marks = (ev[b.comp] || []).filter(x => x.src !== 'focus' && x.date >= b.start && x.date <= to);
+  const g = marks.filter(x => x.v > 0).length, bad = marks.filter(x => x.v < 0).length;
+  const lessons = d.lessons.filter(l => l.drill && l.drill.block === b.id).slice().reverse();
+  const avgEst = ests.length ? avg(ests.map(x => x.est)) : null;
+  const strong = ests.filter(x => x.est >= 0.6).length;
+  const recommend = (ests.length >= 3 && strong >= Math.ceil(ests.length * 0.75) && bad <= 1) || (g >= 2 && bad === 0 && (!ests.length || avgEst >= 0.6)) ? 'ok' : 'again';
+  let why;
+  if (recommend === 'ok') why = ests.length >= 3 ? `In partita l’hai stimata 6 su 10 o più in ${strong} ${strong === 1 ? 'partita' : 'partite'} su ${ests.length}.` : `Nelle partite del blocco è andata bene ${g} volte e mai da sistemare.`;
+  else if (!ms.length) why = 'Non ci sono partite registrate in queste settimane: senza prove dal campo conviene continuare.';
+  else if (ests.length < 3 && !marks.length) why = 'Le prove dalle partite sono ancora poche: altre quattro settimane danno un quadro più chiaro.';
+  else why = 'In partita non è ancora abbastanza costante: con altre quattro settimane la consolidi.';
+  return { ms, ests, avgEst, strong, g, bad, lessons, recommend, why };
+}
+function startBlock({ comp, level, goal, ifthen, pre }) {
+  const cur = activeBlock();
+  if (cur) putDoc('blocks', { ...cur, status: 'closed', closedAt: todayISO(), outcome: 'pausa' });
+  const c = COMP_BY_ID[comp];
+  const now = nowISO();
+  const b = putDoc('blocks', {
+    id: uid(), comp, start: todayISO(), weeks: 4, level: clamp(+level || 1, 1, 4), levelSetAt: now,
+    goal: (goal || c.goal).trim(), ifthen: (ifthen || c.ifthen[0]).trim(), status: 'active',
+    test: isNum(pre) ? { pre: +pre } : {},
+  });
+  putSettings({ intention: { text: b.ifthen, area: c.areas[0], setAt: todayISO(), block: b.id } });
+  return b;
+}
+function closeBlock(b, outcome, post) {
+  return putDoc('blocks', { ...b, status: 'closed', closedAt: todayISO(), outcome, levelEnd: blockLevel(b), test: { ...(b.test || {}), ...(isNum(post) ? { post: +post } : {}) } });
+}
+function setBlockLevel(b, level) { putDoc('blocks', { ...b, level: clamp(level, 1, 4), levelSetAt: nowISO() }); }
+function extendBlock(b) { putDoc('blocks', { ...b, weeks: (b.weeks || 4) + 2 }); }
 
 /* ---- court.js ---- */
 /* ================= COURT GEOMETRY (metri) ================= */
@@ -2133,13 +2736,13 @@ function Seg({ options, value, onChange }) {
 function Rate({ value, onChange, labels }) {
   return html`<div class="rate" role="group">${[1, 2, 3, 4, 5].map(n => html`<button key=${n} type="button" aria-pressed=${value === n} onClick=${() => onChange(value === n ? 0 : n)} aria-label=${labels ? labels[n - 1] : String(n)}>${n}</button>`)}</div>`;
 }
-function Stepper({ value, onChange, step = 1, min = 0, max = 99, suffix, id }) {
+function Stepper({ value, onChange, step = 1, min = 0, max = 99, suffix, id, start }) {
   const v = isNum(value) ? +value : null;
   const set = n => onChange(n == null ? null : clamp(n, min, max));
   return html`<div class="stepper">
     <button type="button" onClick=${() => set(v == null ? min : v - step)} aria-label="Meno">−</button>
     <input id=${id} class="inp" inputmode="numeric" pattern="[0-9]*" placeholder="—" value=${v == null ? '' : v} onInput=${e => { const t = e.currentTarget.value.replace(/[^0-9]/g, ''); set(t === '' ? null : +t); }} />
-    <button type="button" onClick=${() => set(v == null ? (suffix === '%' ? 50 : 10) : v + step)} aria-label="Più">+</button>
+    <button type="button" onClick=${() => set(v == null ? (start != null ? start : suffix === '%' ? 50 : 10) : v + step)} aria-label="Più">+</button>
     ${suffix ? html`<span class="faint" style="font-weight:700">${suffix}</span>` : null}
   </div>`;
 }
@@ -2588,6 +3191,7 @@ function Oggi() {
   const lastBad = lastMatch ? marksText(lastMatch).bad : [];
   const whenTxt = x => { if (!x) return ''; if (x.k === 0) return 'oggi'; if (x.k === 1) return 'domani'; const dd = parseISO(x.iso); return `${WD[dd.getDay()].toLowerCase()} ${dd.getDate()}`; };
   const npGood = k.np != null && k.np >= 50;
+  const blk = activeBlock(), bc = blk ? COMP_BY_ID[blk.comp] : null, blv = blk ? blockLevel(blk) : 0;
   return html`<main class="screen">
     <header class="hdr">
       <div><div class="eyebrow">${fmtLong(todayISO())}</div><h1>Oggi</h1></div>
@@ -2599,6 +3203,7 @@ function Oggi() {
     <section class="board" aria-label="Intenzione della prossima partita">
       <${BoardDeco} />
       <div class="eyebrow">Prossima partita${nm ? ' · ' + whenTxt(nm) : ''}</div>
+      ${blk ? html`<button class="board-block" type="button" onClick=${() => nav.tab('progressi')}>Blocco: ${bc.name} · settimana ${blockWeek(blk)} di ${blk.weeks || 4}${I.chev}</button>` : null}
       <div class="lbl">LA TUA INTENZIONE</div>
       ${intent
         ? html`<div class="intent">${intent.text}</div>`
@@ -2617,6 +3222,12 @@ function Oggi() {
       <button type="button" onClick=${() => nav.push({ type: 'matchForm' })}><span class="qi" style="background:var(--ball);color:var(--ball-ink)">${I.racket}</span>Partita</button>
       <button type="button" onClick=${() => nav.push({ type: 'pointEditor' })}><span class="qi" style="background:var(--court);color:#fff">${I.court}</span>Punto sul campo</button>
     </div>
+
+    ${!blk && !d.example ? html`<button class="card nudge" type="button" onClick=${() => nav.push({ type: 'blockStart' })}>
+      <span class="nudge-ic">${I.target}</span>
+      <span><b>Scegli il focus delle prossime 4 settimane</b><small>Un esercizio mirato in lezione e un piano per le partite. L’app ti propone da dove partire.</small></span>
+      ${I.chev}
+    </button>` : null}
 
     <section class="sec">
       <div class="sec-h"><h2>Ripasso di oggi</h2><button class="link" type="button" onClick=${() => nav.tab('ripasso')}>Ripasso</button></div>
@@ -2644,7 +3255,11 @@ function Oggi() {
     ${nl ? html`<section class="sec">
       <div class="sec-h"><h2>Prepara la lezione</h2><span class="faint" style="font-weight:600">${cap(whenTxt(nl))}</span></div>
       <div class="card prep">
-        ${prep ? html`
+        ${blk ? html`
+          <div class="eyebrow" style="color:var(--accent-ink)">Blocco ${bc.name} · esercizio di livello ${blv} (${DRILL_LEVELS[blv - 1].name.toLowerCase()})</div>
+          <div class="ask">${bc.drills[blv - 1]}</div>
+          <div class="muted" style="font-size:14px">Chiedi al maestro: «${bc.coach}»</div>`
+        : prep ? html`
           <div class="eyebrow" style="color:var(--accent-ink)">Torna spesso: ${prep.label} · ${prep.count} su ${prep.n} partite</div>
           <div class="ask">Chiedi al maestro: ${prep.ask}.</div>
           ${prep.recurring ? html`<div class="muted" style="font-size:14px">Da raccontargli: «${trimTo(prep.recurring, 140)}»</div>` : null}`
@@ -2826,7 +3441,7 @@ function Progressi() {
   const markedMatches = d.matches.slice(0, 10).filter(m => Object.keys(matchMarks(m)).length).length;
   const withData = rows.filter(r => r.marked > 0).sort((a, b) => b.bad - a.bad || b.marked - a.marked);
   const without = rows.filter(r => r.marked === 0);
-  const [open, setOpen] = useState(st.phase || 1);
+  const ov = pathOverview(d);
   const insight = st.insight && st.insight.summary ? st.insight : null;
   const readMatches = () => { if (aiAvailable() && !d.example) nav.push({ type: 'relay', kind: 'insight' }); };
   const useIntention = () => {
@@ -2837,10 +3452,6 @@ function Progressi() {
   const chron = d.matches.slice(0, 10).reverse();
   const uf = chron.filter(m => isNum(m.unforced)), np = chron.filter(m => isNum(m.netPct));
   const dots = d.matches.slice(0, 12).reverse().filter(m => m.intentionMet);
-  const feel = avg(d.lessons.filter(l => +l.feel > 0).map(l => +l.feel));
-  const focusCounts = {};
-  d.lessons.forEach(l => { const a = areaId(l.focus); if (a) focusCounts[a] = (focusCounts[a] || 0) + 1; });
-  const focus = Object.entries(focusCounts).sort((a, b) => b[1] - a[1])[0];
   const as = assessmentsSorted();
   const last = as[as.length - 1], prev = as[as.length - 2];
   const ws = last ? weighted(last.values) : null;
@@ -2852,13 +3463,14 @@ function Progressi() {
     if (+self <= 4 && ev.g > ev.b) return 'le partite dicono di più';
     return '';
   };
-  const phase = PHASES[(st.phase || 1) - 1] || PHASES[0];
   return html`<main class="screen">
-    <header class="hdr"><div><div class="eyebrow">${d.matches.length > 1 ? `Dalle tue ultime ${Math.min(10, d.matches.length)} partite` : d.matches.length === 1 ? 'Dalla tua ultima partita' : 'Dalle tue partite'}</div><h1>Progressi</h1></div></header>
+    <header class="hdr"><div><div class="eyebrow">Tappa ${ov.tappa} di ${TAPPE.length} · ${ov.current.name}</div><h1>Progressi</h1></div></header>
     ${d.example ? html`<${ExampleBanner} />` : null}
+    ${ov.active ? html`<${BlockCard} ov=${ov} d=${d} />` : html`<${StartBlockCard} ov=${ov} d=${d} />`}
+    <${PathMap} ov=${ov} d=${d} />
 
-    <section class="card story" aria-label="Cosa dicono le partite">
-      <div class="k-lbl">Cosa dicono le partite</div>
+    <section class="sec"><div class="sec-h"><h2>Cosa dicono le partite</h2><span class="faint" style="font-weight:600">${d.matches.length > 1 ? `ultime ${Math.min(10, d.matches.length)}` : ''}</span></div>
+    <div class="card story" aria-label="Cosa dicono le partite">
       ${markedMatches < 2
         ? html`<div class="muted" style="font-size:15px">Racconta due o tre partite e segna le aree andate bene o da sistemare. Qui vedrai cosa sta migliorando e cosa continua a tornare.</div>`
         : html`<div class="story">
@@ -2880,6 +3492,7 @@ function Progressi() {
       ${!d.example && d.matches.length >= 2 && aiAvailable() ? html`<div style="margin-top:12px">
         <button class="btn btn-primary sm" type="button" onClick=${readMatches}>${I.spark} ${insight ? 'Aggiorna la lettura' : 'Fai leggere le partite a Claude'}</button>
       </div>` : null}
+    </div>
     </section>
 
     <section class="sec">
@@ -2918,32 +3531,6 @@ function Progressi() {
             <div class="legend" style="justify-content:flex-start;margin-top:10px"><span><span class="pill-dot" style="background:var(--good)"></span> sì</span><span><span class="pill-dot" style="background:var(--warn)"></span> in parte</span><span><span class="pill-dot" style="background:var(--bad)"></span> no</span>${k.reset != null ? html`<span>ripartenza dopo l’errore <b>${num1(k.reset)}</b>/5</span>` : null}</div>`
           : html`<div class="muted" style="font-size:14px;margin-top:8px">Dopo ogni partita segna se ci sei riuscito. Qui vedi quante volte l’intenzione è diventata un’abitudine.</div>`}
         </div>
-      </div>
-    </section>
-
-    <section class="sec">
-      <div class="sec-h"><h2>Allenamenti</h2><span class="faint" style="font-weight:600">${d.lessons.length} ${d.lessons.length === 1 ? 'lezione' : 'lezioni'}</span></div>
-      <div class="kpis">
-        <div class="kpi"><div class="k-lbl">Voto lezioni</div><div class="k-val">${num1(feel)}<small>/5</small></div><div class="k-sub">media di quelle registrate</div></div>
-        <div class="kpi"><div class="k-lbl">Più allenata</div><div class="k-val" style="font-size:24px;line-height:1.1">${focus ? AREA_BY_ID[focus[0]].label : '—'}</div><div class="k-sub">${focus ? `${focus[1]} ${focus[1] === 1 ? 'lezione' : 'lezioni'}` : 'la trova da sola dagli appunti'}</div></div>
-      </div>
-    </section>
-
-    <section class="sec">
-      <div class="sec-h"><h2>Il percorso</h2><span class="faint" style="font-weight:600">fase ${phase.n}</span></div>
-      <div class="stack">
-        ${PHASES.map(ph => html`<div key=${ph.n} class=${'phase' + ((st.phase || 1) === ph.n ? ' on' : '')}>
-          <button class="phase-h" type="button" onClick=${() => setOpen(open === ph.n ? 0 : ph.n)} aria-expanded=${open === ph.n}>
-            <span class="phase-n">${ph.n}</span>
-            <span><span class="phase-t">${ph.t}</span><br /><span class="phase-s">${ph.s}</span></span>
-            ${(st.phase || 1) === ph.n ? html`<span class="tag tag-lesson">Adesso</span>` : I.chev}
-          </button>
-          ${open === ph.n ? html`<div>
-            <div class="phase-grid">${ph.f.map(([h, t]) => html`<div key=${h}><b>${h}</b>${t}</div>`)}</div>
-            ${(st.phase || 1) !== ph.n ? html`<button class="btn btn-soft sm" type="button" style="margin-top:10px" onClick=${() => { putSettings({ phase: ph.n }); toast('Fase aggiornata'); }}>Sono in questa fase</button>` : null}
-          </div>` : null}
-        </div>`)}
-        <div class="muted" style="font-size:13.5px;padding:0 4px">Il traguardo del livello intermedio solido: colpi base affidabili e più della metà dei punti vinti a rete.</div>
       </div>
     </section>
 
@@ -2997,6 +3584,9 @@ function LessonForm({ s }) {
     : { id: uid(), kind: 'lesson', date: todayISO(), type: 'Lezione', focus: '', learned: '', key: '', coach: '', consolidate: '', cue: '', feel: 0, category: '', routes: {} });
   const [picking, setPicking] = useState(null);
   const set = (k, v) => setF(p => ({ ...p, [k]: v }));
+  const db = (f.drill && S.blocks[f.drill.block]) || (orig ? null : activeBlock());
+  const dc = db ? COMP_BY_ID[db.comp] : null;
+  const dlv = f.drill && f.drill.level ? f.drill.level : (db ? blockLevel(db) : 1);
   const detected = mentionedAreas([f.learned, f.key].join('. '))[0] || '';
   const focus = f.focus || detected;
   const routes = routeText(f.learned, focus, f.routes);
@@ -3015,6 +3605,14 @@ function LessonForm({ s }) {
       <${DateChip} id="ldate" value=${f.date} onChange=${v => set('date', v)} />
       <select id="ltype" value=${f.type} onChange=${e => set('type', e.currentTarget.value)} aria-label="Tipo di sessione">${LESSON_TYPES.map(t => html`<option key=${t} value=${t}>${t}</option>`)}</select>
     </div>
+    ${dc ? html`<div class="card focus-card">
+      <div class="k-lbl">Esercizio del blocco · ${dc.name}</div>
+      <div class="focus-lv"><b>Livello ${dlv} · ${DRILL_LEVELS[dlv - 1].name}</b><p>${dc.drills[dlv - 1]}</p></div>
+      <div class="lbl focus-q">Com’è andato?</div>
+      <${Chips} value=${f.drill ? f.drill.res : ''} onChange=${v => set('drill', v ? { block: db.id, comp: db.comp, level: dlv, res: v } : null)}
+        options=${DRILL_RES} render=${o => html`${o.label}<small>${o.sub}</small>`} />
+      <div class="hint">Se è stato facile, la prossima volta sali di livello; se è stato difficile, scendi di uno.</div>
+    </div>` : null}
     <${Field} label="Cosa hai imparato?" id="llearn" hint="Scrivi una frase per ogni cosa: l’app mette ciascuna nella sezione giusta del ripasso. Puoi anche dettare con il microfono della tastiera.">
       <textarea id="llearn" class="inp big" value=${f.learned} onInput=${e => set('learned', e.currentTarget.value)} placeholder="Es. Sulla doppia parete aspetto il secondo rimbalzo. Poi alzo un lob profondo in diagonale. Salgo a rete solo se il lob li ha passati."></textarea><//>
     ${routes.length ? html`<div class="routes" aria-live="polite">
@@ -3055,6 +3653,8 @@ function MatchForm({ s }) {
       marks: {}, good: '', recurring: '', reset: 0, unforced: null, netPct: null, perceived: '', notes: '',
     });
   const [touched, setTouched] = useState(() => orig ? Object.fromEntries(Object.keys(matchMarks(orig)).map(k => [k, true])) : {});
+  const fb = (f.focus && S.blocks[f.focus.block]) || (orig ? null : activeBlock());
+  const fc = fb ? COMP_BY_ID[fb.comp] : null;
   const set = (k, v) => setF(p => ({ ...p, [k]: v }));
   const story = [f.perceived, f.good, f.recurring].filter(Boolean).join('. ');
   const sug = suggestMarks(story);
@@ -3090,6 +3690,12 @@ function MatchForm({ s }) {
       <div class="lbl" style="font-size:13.5px;font-weight:700;color:var(--ink-2)">Ci sei riuscito?</div>
       <${Chips} value=${f.intentionMet} onChange=${v => set('intentionMet', v)} options=${MET_OPTS} />
     </div>
+    ${fc ? html`<div class="card focus-card">
+      <div class="k-lbl">Il focus del blocco · ${fc.name}</div>
+      <div class="lbl focus-q">${fc.measure}</div>
+      <${Chips} value=${f.focus && f.focus.comp === fc.id ? f.focus.est : ''} onChange=${v => set('focus', v === '' ? null : { block: fb.id, comp: fc.id, est: v })} options=${EST_OPTS} />
+      <div class="hint">Basta una stima: serve a vedere se il focus passa in partita. Se non è capitato, lascia vuoto.</div>
+    </div>` : null}
     <${Field} label="Racconta la partita" id="mperc" hint="Cosa ha funzionato, cosa ti ha messo in difficoltà, cosa facevano gli avversari. Puoi dettare con il microfono della tastiera.">
       <textarea id="mperc" class="inp big" value=${f.perceived} onInput=${e => set('perceived', e.currentTarget.value)} placeholder="Es. I lob sono andati bene e dal vetro sono uscito pulito. Sul lob al rovescio ho sbagliato tre smash e mi sono ritrovato dietro con il compagno a rete."></textarea><//>
     <div class="field">
@@ -3173,6 +3779,7 @@ function EntryView({ s }) {
         ${e.coach ? html`<h2>Cosa mi ha corretto il maestro</h2><p class="body">${e.coach}</p>` : null}
         ${e.consolidate ? html`<h2>Da consolidare</h2><p class="body">${e.consolidate}</p>` : null}
         ${e.cue ? html`<div class=${'cuebox' + (e.cue.length > 50 ? ' xlong' : e.cue.length > 22 ? ' long' : '')}><b>Da ripetere in campo</b><div>${e.cue}</div></div>` : null}
+        ${e.drill && COMP_BY_ID[e.drill.comp] ? html`<p class="faint" style="font-size:14px;margin-top:14px">Esercizio del blocco ${COMP_BY_ID[e.drill.comp].name}: livello ${e.drill.level}, ${DRILL_RES_BY[e.drill.res] ? DRILL_RES_BY[e.drill.res].label.toLowerCase() : ''}.</p>` : null}
         <div class="row-flex" style="gap:8px;flex-wrap:wrap;margin-top:16px">
           ${e.feel ? html`<span class="tag tag-point">Lezione: ${e.feel}/5</span>` : null}
           ${cat ? html`<span class="tag tag-lesson">${cat.code} · ${cat.short}</span>` : null}
@@ -3201,6 +3808,7 @@ function EntryView({ s }) {
         ${e.intentionMet ? metTag(e.intentionMet) : html`<span class="faint">Non valutata</span>`}
       </div>` : null}
       <${MarksTags} m=${e} />
+      ${e.focus && COMP_BY_ID[e.focus.comp] && isNum(e.focus.est) ? html`<p class="faint" style="font-size:14px;margin-top:10px">Focus del blocco, ${COMP_BY_ID[e.focus.comp].name}: ${estLabel(e.focus.est)} su 10.</p>` : null}
       ${isNum(e.unforced) || isNum(e.netPct) ? html`<div class="kpis" style="margin-top:12px">
         <div class="kpi"><div class="k-lbl">Errori gratuiti</div><div class="k-val">${isNum(e.unforced) ? e.unforced : '—'}</div></div>
         <div class="kpi"><div class="k-lbl">Punti a rete</div><div class="k-val">${isNum(e.netPct) ? e.netPct : '—'}${isNum(e.netPct) ? html`<small>%</small>` : ''}</div></div>
@@ -3637,7 +4245,9 @@ function Intention() {
   const [text, setText] = useState((st.intention && st.intention.text) || '');
   const [area, setArea] = useState(areaId(st.intention && st.intention.area));
   const prep = lessonPrep(d.matches);
-  const sugg = [...INTENT_SUGGEST.filter(x => prep && x.a === prep.area), ...INTENT_SUGGEST.filter(x => !prep || x.a !== prep.area)];
+  const blk = activeBlock(), bc = blk ? COMP_BY_ID[blk.comp] : null;
+  const bsug = bc ? [...new Set([blk.ifthen, ...bc.ifthen])].map(t => ({ t, a: bc.areas[0], blk: bc.name })) : [];
+  const sugg = [...bsug, ...INTENT_SUGGEST.filter(x => prep && x.a === prep.area), ...INTENT_SUGGEST.filter(x => !prep || x.a !== prep.area)].filter((x, i, arr) => arr.findIndex(y => y.t === x.t) === i);
   const save = () => {
     if (!text.trim()) { toast('Scrivi l’intenzione'); return; }
     putSettings({ intention: { text: text.trim(), area: area || mentionedAreas(text)[0] || '', setAt: todayISO() } }); toast('Intenzione salvata'); nav.pop();
@@ -3648,7 +4258,7 @@ function Intention() {
     <${Field} label="La tua intenzione" id="itext"><textarea id="itext" class="inp" style="min-height:84px" value=${text} onInput=${e => setText(e.currentTarget.value)} placeholder="Es. Se mi fanno un lob profondo, gioco la bandeja in diagonale e rientro"></textarea><//>
     <div class="field"><div class="lbl">Su quale area lavora</div><${Chips} value=${area} suggested=${mentionedAreas(text)[0] || ''} onChange=${setArea} options=${MATCH_AREAS.map(a => ({ id: a.id, label: a.label }))} /></div>
     <div class="form-sec">Qualche idea${prep ? ` · nelle ultime partite torna ${prep.label.toLowerCase()}` : ''}</div>
-    <div class="list">${sugg.map(x => html`<button key=${x.t} class="post" type="button" onClick=${() => { setText(x.t); setArea(x.a); }}><div class="eb">${AREA_BY_ID[x.a].label}</div><h3 style="font-size:16.5px">${x.t}</h3></button>`)}</div>
+    <div class="list">${sugg.map(x => html`<button key=${x.t} class="post" type="button" onClick=${() => { setText(x.t); setArea(x.a); }}><div class="eb">${x.blk ? 'Dal blocco · ' + x.blk : AREA_BY_ID[x.a].label}</div><h3 style="font-size:16.5px">${x.t}</h3></button>`)}</div>
     ${st.intention && st.intention.text ? html`<button class="btn btn-ghost" type="button" style="margin-top:14px;padding:0" onClick=${clear}>Togli l’intenzione attuale</button>` : null}
   <//>`;
 }
@@ -3675,6 +4285,20 @@ function toMarkdown() {
       if (x.theory) L.push(`**Dalla teoria:** ${x.theory}`);
       if (x.question) L.push('', `> **D:** ${x.question}`, `> **R:** ${x.answer || ''}`);
       L.push('', `#padel/${c.id}${(x.tags || []).map(t => ' #' + t.replace(/\s+/g, '-')).join('')}`, '');
+    });
+  }
+  const blocks = blocksAll();
+  if (blocks.length) {
+    L.push('## Percorso', '');
+    const OUT = { ok: 'acquisita, prossimo focus', again: 'altre 4 settimane', pausa: 'in pausa' };
+    blocks.slice().reverse().forEach(b => {
+      const c = COMP_BY_ID[b.comp];
+      L.push(`### ${c.name} · dal ${fmtLong(b.start).toLowerCase()}${b.status === 'closed' && b.closedAt ? ' al ' + fmtLong(b.closedAt).toLowerCase() : ' (in corso)'}`);
+      L.push(`**Obiettivo:** ${b.goal}`, `**Piano:** ${b.ifthen}`);
+      if (b.status === 'closed') L.push(`**Esito:** ${OUT[b.outcome] || b.outcome || ''}`);
+      const t = b.test || {};
+      if (isNum(t.pre) || isNum(t.post)) L.push(`**Prova:** ${[isNum(t.pre) ? t.pre + '/10 all’inizio' : '', isNum(t.post) ? t.post + '/10 alla fine' : ''].filter(Boolean).join(', ')}`);
+      L.push(`#padel/percorso #padel/${c.id}`, '');
     });
   }
   L.push('## Lezioni', '');
@@ -3717,7 +4341,7 @@ async function exportFile(kind) {
   const today = todayISO();
   const json = kind === 'json';
   const content = json
-    ? JSON.stringify({ app: 'Padel Lab', version: 1, exportedAt: nowISO(), entries: Object.values(S.entries), points: Object.values(S.points), cards: Object.values(S.cards), assessments: Object.values(S.assessments), settings: S.settings, srs: S.srs }, null, 2)
+    ? JSON.stringify({ app: 'Padel Lab', version: 1, exportedAt: nowISO(), entries: Object.values(S.entries), points: Object.values(S.points), cards: Object.values(S.cards), assessments: Object.values(S.assessments), blocks: Object.values(S.blocks), settings: S.settings, srs: S.srs }, null, 2)
     : toMarkdown();
   const filename = json ? `padel-lab-backup-${today}.json` : `Padel Lab ${today}.md`;
   const r = await shareOrDownload(filename, content, json ? 'application/json' : 'text/plain');
@@ -3820,13 +4444,354 @@ function Settings() {
   <//>`;
 }
 
+/* ---- pathui.js ---- */
+/* ================= PERCORSO: interfaccia ================= */
+function StatusChip({ s }) {
+  if (s.regressed) return html`<span class="stchip st-work">Da rivedere</span>`;
+  const meta = STATUS[s.st];
+  return html`<span class=${'stchip ' + meta.cls}>${s.decl && !s.n && s.st === 'regge' ? 'Segnata da te' : meta.label}</span>`;
+}
+function EstRow({ items, note }) {
+  return html`<div class="estrow">${items.map((x, i) => html`<span key=${i} class=${'est ' + (x.est >= 0.6 ? 'g' : x.est < 0.4 ? 'b' : 'm')} title=${x.date ? fmtShort(x.date) : ''}>${estLabel(x.est)}</span>`)}${note ? html`<small>${note}</small>` : null}</div>`;
+}
+function WeeksBar({ b }) {
+  const weeks = b.weeks || 4, over = blockOver(b), wk = blockWeek(b);
+  return html`<div class="weeks">
+    <div class="weeks-bar" aria-hidden="true">${Array.from({ length: weeks }, (_, i) => html`<i key=${i} class=${over || i < wk - 1 ? 'done' : i === wk - 1 ? 'now' : ''}></i>`)}</div>
+    <span>${over ? 'Settimane finite' : `Settimana ${wk} di ${weeks}`}</span>
+  </div>`;
+}
+
+/* ---------- il blocco in corso ---------- */
+function BlockCard({ ov, d }) {
+  const b = ov.active, c = COMP_BY_ID[b.comp];
+  const lv = blockLevel(b), L = DRILL_LEVELS[lv - 1];
+  const st = blockStats(b, d, ov.ev);
+  const over = blockOver(b);
+  const resTxt = st.lessons.map(l => DRILL_RES_BY[l.drill.res]).filter(r => r && r.id !== 'no').map(r => r.label.toLowerCase());
+  return html`<section class="bcard" aria-label="Il blocco in corso">
+    <div class="bcard-top">
+      <div class="eyebrow">Il tuo blocco · tappa ${c.t}</div>
+      <h2 class="bcard-t">${c.name}</h2>
+      <${WeeksBar} b=${b} />
+    </div>
+    <div class="bcard-goal"><span class="k-lbl">Obiettivo</span>${b.goal}</div>
+    <div class="bcard-grid">
+      <button type="button" class="bcard-cell" onClick=${() => nav.push({ type: 'comp', id: c.id })}>
+        <span class="k-lbl">In lezione</span><b>Livello ${lv} · ${L.name}</b><span class="bcard-p">${c.drills[lv - 1]}</span>
+      </button>
+      <div class="bcard-cell">
+        <span class="k-lbl">In partita</span><span class="bcard-if">${b.ifthen}</span>
+      </div>
+    </div>
+    <div class="bcard-ev">
+      <span class="k-lbl">Come sta andando</span>
+      ${st.ests.length ? html`<${EstRow} items=${st.ests} note="su 10, una partita per volta" />`
+        : html`<p>Dopo ogni partita stima quante volte su 10 ti è riuscito: lo trovi nel modulo della partita.</p>`}
+      ${st.g || st.bad ? html`<p>Nei racconti: ${st.g} ${st.g === 1 ? 'volta' : 'volte'} bene, ${st.bad} da sistemare.</p>` : null}
+      ${resTxt.length ? html`<p>In lezione l’esercizio è stato: ${resTxt.join(', ')}.</p>` : null}
+    </div>
+    ${over ? html`<div class="bcard-over">Le ${b.weeks || 4} settimane sono finite: chiudi il blocco e decidi come proseguire.</div>` : null}
+    <div class="btn-row">
+      <button class="btn btn-glass sm" type="button" onClick=${() => nav.push({ type: 'comp', id: c.id })}>Scheda</button>
+      <button class=${'btn sm ' + (over ? 'btn-ball' : 'btn-glass')} type="button" onClick=${() => nav.push({ type: 'blockClose', id: b.id })}>Chiudi il blocco</button>
+    </div>
+  </section>`;
+}
+function StartBlockCard({ ov, d }) {
+  const top = recommendFocus(ov, d)[0];
+  if (!top) {
+    const last = ov.tappa >= TAPPE.length;
+    return html`<section class="card start-card">
+      <div class="k-lbl">Il prossimo blocco</div>
+      <h2 class="start-t">${last ? 'Percorso completato' : `Tappa ${ov.tappa} completata`}</h2>
+      <p class="muted">${last ? 'Tutte le competenze reggono in partita o le hai segnate tu. Per tenerle vive, riapri un blocco quando una torna da sistemare.' : `Le competenze di questa tappa reggono in partita o le hai segnate tu. La prossima è «${TAPPE[ov.tappa].title.toLowerCase()}».`}</p>
+      ${!last ? html`<div class="btn-row"><button class="btn btn-primary sm" type="button" onClick=${() => { setTappa(ov.tappa + 1); toast(`Tappa ${ov.tappa + 1}: ${TAPPE[ov.tappa].name}`); }}>Passa alla tappa ${ov.tappa + 1}</button></div>` : null}
+    </section>`;
+  }
+  return html`<section class="card start-card">
+    <div class="k-lbl">Il prossimo blocco</div>
+    <h2 class="start-t">${top.c.name}</h2>
+    <p class="start-why">${top.why}</p>
+    <p class="muted">Quattro settimane su un solo focus: un esercizio mirato in lezione, un piano «se… allora…» in partita e una stima veloce dopo ogni partita.</p>
+    <div class="btn-row">
+      <button class="btn btn-primary sm" type="button" onClick=${() => nav.push({ type: 'blockStart', comp: top.c.id })}>Inizia il blocco</button>
+      <button class="btn btn-soft sm" type="button" onClick=${() => nav.push({ type: 'blockStart' })}>Altre scelte</button>
+    </div>
+  </section>`;
+}
+
+/* ---------- la mappa delle tappe ---------- */
+function PathMap({ ov, d }) {
+  const [open, setOpen] = useState(ov.tappa);
+  return html`<section class="sec">
+    <div class="sec-h"><h2>Il percorso</h2><button class="link" type="button" onClick=${() => nav.push({ type: 'method' })}>Come funziona</button></div>
+    <ol class="path">
+      ${ov.tappe.map(t => {
+        const cur = t.n === ov.tappa, isOpen = open === t.n;
+        const kpi = isOpen ? tappaKpi(t, d) : null;
+        return html`<li key=${t.n} class=${'tp' + (cur ? ' now' : '') + (t.done ? ' done' : '')}>
+          <button class="tp-h" type="button" aria-expanded=${isOpen} onClick=${() => setOpen(isOpen ? 0 : t.n)}>
+            <span class="tp-n">${t.done ? I.checkS : t.n}</span>
+            <span class="tp-tt"><b>${t.name}</b><small>${t.title}</small></span>
+            ${cur ? html`<span class="tag tag-lesson">Sei qui</span>` : html`<span class="tp-c num">${t.ok}/${t.total}</span>`}
+          </button>
+          ${isOpen ? html`<div class="tp-b">
+            <p class="tp-d">${t.d}</p>
+            <div class="comps">${t.list.map(c => { const s = ov.comps[c.id]; return html`<button key=${c.id} class="comp" type="button" onClick=${() => nav.push({ type: 'comp', id: c.id })}>
+              <span class=${'cdot ' + (s.regressed ? 'st-work' : STATUS[s.st].cls)}></span>
+              <span class="comp-t"><b>${c.name}</b><small>${s.active ? `Blocco in corso · settimana ${blockWeek(s.active)}` : evidenceText(s)}</small></span>
+              <${StatusChip} s=${s} />
+            </button>`; })}</div>
+            ${kpi ? html`<div class=${'tp-kpi' + (kpi.ok === true ? ' ok' : kpi.ok === false ? ' no' : '')}>
+              <span class="k-lbl">${kpi.label}</span><b class="num">${kpi.value}</b><small>${kpi.note}</small></div>` : null}
+            ${cur && t.done && t.n < TAPPE.length ? html`<button class="btn btn-primary sm" type="button" onClick=${() => { setTappa(t.n + 1); setOpen(t.n + 1); toast(`Tappa ${t.n + 1}: ${TAPPE[t.n].name}`); }}>Passa alla tappa ${t.n + 1}</button>` : null}
+            ${!cur ? html`<button class="btn btn-ghost sm" type="button" style="padding:0" onClick=${() => { setTappa(t.n); toast(`Tappa ${t.n}: ${t.name}`); }}>Sono a questa tappa</button>` : null}
+          </div>` : null}
+        </li>`;
+      })}
+    </ol>
+  </section>`;
+}
+
+/* ---------- scheda di una competenza ---------- */
+function CompView({ s }) {
+  const c = COMP_BY_ID[s.id];
+  if (!c) return html`<${NotFound} what="Competenza" />`;
+  const d = data(), ov = pathOverview(d);
+  const st = ov.comps[c.id], t = TAPPE[c.t - 1];
+  const b = ov.active && ov.active.comp === c.id ? ov.active : null;
+  const lv = b ? blockLevel(b) : null;
+  const curInt = S.settings.intention && S.settings.intention.text;
+  const setInt = txt => {
+    putSettings({ intention: { text: txt, area: c.areas[0], setAt: todayISO(), ...(b ? { block: b.id } : {}) } });
+    toast('È l’intenzione della prossima partita');
+  };
+  const changeLevel = n => { setBlockLevel(b, n); toast(`Esercizio di livello ${n}`); };
+  return html`<${Sheet} title=${c.name}
+    foot=${!b ? html`<button class="btn btn-primary block" type="button" onClick=${() => nav.push({ type: 'blockStart', comp: c.id })}>Inizia un blocco su questo</button>` : null}>
+    <article class="art">
+      <div class="eb"><span>Tappa ${c.t} · ${t.name}</span><${StatusChip} s=${st} /></div>
+      <h1 class=${c.name.length > 22 ? 'long' : ''}>${c.name}</h1>
+      <p class="lede">${c.what}</p>
+      <div class="card evid">
+        <div class="k-lbl">Cosa dicono le partite</div>
+        <p>${evidenceText(st)}.</p>
+        ${st.ests.length ? html`<${EstRow} items=${st.ests} note="stime su 10" />` : null}
+        ${st.regressed ? html`<div class="warnline" style="font-size:15px"><span class="x">✕</span><span>L’avevi chiusa, ma nelle ultime partite è tornata da sistemare: vale un altro blocco.</span></div>` : null}
+        <p class="faint">Diventa solida con almeno tre partite in cui va bene e al massimo una da sistemare, distribuite su tre settimane o più.</p>
+      </div>
+
+      <h2>Come si allena</h2>
+      <p class="muted" style="font-size:14.5px">Sali di livello quando in un esercizio ne fai bene 8 su 10, scendi se ne fai meno di 5. Dopo ogni lezione lo segni e il livello si adatta.</p>
+      <ol class="levels">${DRILL_LEVELS.map((L, i) => html`<li key=${i} class=${lv === L.n ? 'on' : ''}>
+        <span class="lv-n">${L.n}</span>
+        <div><b>${L.name}</b>${lv === L.n ? html` <span class="tag tag-lesson">Adesso</span>` : null}<p>${c.drills[i]}</p>
+          ${b && lv !== L.n ? html`<button class="btn btn-ghost sm lv-set" type="button" onClick=${() => changeLevel(L.n)}>Passa a questo livello</button>` : null}</div>
+      </li>`)}</ol>
+      <div class="quote">Chiedi al maestro: «${c.coach}»</div>
+
+      <h2>In partita</h2>
+      <p class="muted" style="font-size:14.5px">Tocca un piano per farlo diventare l’intenzione della prossima partita.</p>
+      <div class="list">${c.ifthen.map(x => html`<button key=${x} class="post" type="button" onClick=${() => setInt(x)}>
+        <h3 style="font-size:16.5px">${x}</h3>${curInt === x ? html`<span class="tag tag-good" style="margin-top:8px">Intenzione attuale</span>` : null}</button>`)}</div>
+      <div class="chips" style="margin-top:12px">${c.cues.map(q => html`<span class="cue" key=${q}>${q}</span>`)}</div>
+
+      <h2>Come la misuri</h2>
+      <p class="body">${c.measure} Durante il blocco basta una stima dopo ogni partita.</p>
+      <h2>La prova</h2>
+      <p class="body">${c.test} Se il maestro ti dà cinque minuti, falla all’inizio e alla fine del blocco.</p>
+      <h2>Occhio a</h2>
+      <div class="stack">${c.watch.map(w => html`<div class="warnline" key=${w}><span class="x">✕</span><span>${w}</span></div>`)}</div>
+      ${c.extra ? html`<h2>In più</h2><p class="body">${c.extra}</p>` : null}
+
+      <div class="card decl">
+        ${st.decl
+          ? html`<div><b>L’hai segnata come acquisita.</b><p class="muted">Non compare tra i suggerimenti. Se nelle partite torna da sistemare, te lo segnalo.</p></div>
+            <button class="btn btn-soft sm" type="button" onClick=${() => { setDeclared(c.id, false); toast('Rimessa tra i suggerimenti'); }}>Rimettila tra i suggerimenti</button>`
+          : html`<div><b>Ce l’hai già?</b><p class="muted">Segnala come acquisita: esce dai suggerimenti e diventa solida quando le partite lo confermano.</p></div>
+            <button class="btn btn-soft sm" type="button" onClick=${() => { setDeclared(c.id, true); toast('Segnata come acquisita'); }}>Ce l’ho già</button>`}
+      </div>
+    </article>
+  <//>`;
+}
+
+/* ---------- nuovo blocco ---------- */
+function BlockStart({ s }) {
+  const d = data(), ov = pathOverview(d);
+  const rec = recommendFocus(ov, d);
+  const first = s.comp || (rec[0] && rec[0].c.id) || COMPS.find(x => x.t === ov.tappa).id;
+  const lvFor = id => { const st = ov.comps[id].st; return st === 'regge' || st === 'solida' ? 2 : 1; };
+  const [comp, setComp] = useState(first);
+  const c = COMP_BY_ID[comp];
+  const [level, setLevel] = useState(() => lvFor(first));
+  const [goal, setGoal] = useState(c.goal);
+  const [ifthen, setIfthen] = useState(c.ifthen[0]);
+  const [pre, setPre] = useState(null);
+  const pick = id => { const x = COMP_BY_ID[id]; setComp(id); setGoal(x.goal); setIfthen(x.ifthen[0]); setLevel(lvFor(id)); };
+  const shown = rec.slice();
+  if (!shown.some(r => r.c.id === comp)) shown.unshift({ c, why: ov.comps[comp].st === 'nuova' ? 'Scelta da te.' : evidenceText(ov.comps[comp]) + '.', picked: true });
+  const others = COMPS.filter(x => x.t <= Math.max(ov.tappa, c.t) && !shown.some(r => r.c.id === x.id));
+  const start = () => {
+    if (!goal.trim() || !ifthen.trim()) { toast('Scrivi l’obiettivo e il piano'); return; }
+    startBlock({ comp, level, goal, ifthen, pre });
+    toast('Blocco iniziato: l’intenzione della prossima partita è aggiornata');
+    nav.pop();
+  };
+  return html`<${Sheet} title="Nuovo blocco" foot=${html`<button class="btn btn-primary block" type="button" onClick=${start}>Inizia il blocco di 4 settimane</button>`}>
+    ${ov.active ? html`<div class="banner"><div>Il blocco su <b>${COMP_BY_ID[ov.active.comp].name}</b> è ancora aperto: se ne inizi uno nuovo, quello va in pausa.</div></div>` : null}
+    <div class="form-sec" style="margin-top:0">1 · Su cosa lavori</div>
+    <div class="stack">${shown.map((r, i) => html`<button key=${r.c.id} type="button" class=${'pick' + (comp === r.c.id ? ' on' : '')} aria-pressed=${comp === r.c.id} onClick=${() => pick(r.c.id)}>
+      <span class="pick-t"><b>${r.c.name}</b>${i === 0 && !r.picked ? html`<span class="tag tag-lesson">Consigliato</span>` : html`<span class="faint">tappa ${r.c.t}</span>`}</span>
+      <small>${r.why}</small></button>`)}</div>
+    ${others.length ? html`<details class="more" style="margin-top:12px"><summary><span>Altre competenze<small>Fino alla tappa ${Math.max(ov.tappa, c.t)}</small></span></summary>
+      <div class="more-body"><${Chips} value=${''} onChange=${v => v && pick(v)} options=${others.map(x => ({ id: x.id, label: x.name }))} /></div></details>` : null}
+
+    <div class="form-sec">2 · In lezione</div>
+    <p class="muted" style="font-size:14.5px;margin-bottom:10px">Da quale livello di esercizio parti? Dopo ogni lezione il livello si adatta.</p>
+    <div class="stack">${DRILL_LEVELS.map(L => html`<button key=${L.n} type="button" class=${'pick lvpick' + (level === L.n ? ' on' : '')} aria-pressed=${level === L.n} onClick=${() => setLevel(L.n)}>
+      <span class="pick-t"><b>${L.n} · ${L.name}</b></span><small>${c.drills[L.n - 1]}</small></button>`)}</div>
+
+    <div class="form-sec">3 · In partita</div>
+    <${Field} label="L’obiettivo del blocco" id="bgoal" hint="Scrivi cosa farai in campo: è la parte che dipende da te."><input id="bgoal" class="inp" value=${goal} onInput=${e => setGoal(e.currentTarget.value)} /><//>
+    <div class="field"><div class="lbl">Il piano «se… allora…»</div>
+      <div class="stack">${c.ifthen.map(x => html`<button key=${x} type="button" class=${'pick' + (ifthen === x ? ' on' : '')} aria-pressed=${ifthen === x} onClick=${() => setIfthen(x)}><span class="pick-plan">${x}</span></button>`)}</div>
+      <textarea class="inp" style="min-height:76px;margin-top:8px" aria-label="Il piano se allora" value=${ifthen} onInput=${e => setIfthen(e.currentTarget.value)}></textarea>
+      <div class="hint">Diventa l’intenzione della prossima partita. Puoi riscriverlo con parole tue.</div></div>
+    <details class="more"><summary><span>Prova iniziale<small>Facoltativa, se il maestro ti dà cinque minuti</small></span></summary>
+      <div class="more-body"><p class="body" style="font-size:15px">${c.test}</p>
+        <div class="field"><div class="lbl">Risultato su 10</div><${Stepper} id="bpre" value=${pre} max=${10} start=${5} onChange=${setPre} /></div></div></details>
+  <//>`;
+}
+
+/* ---------- chiusura del blocco ---------- */
+function BlockClose({ s }) {
+  const b = S.blocks[s.id];
+  const [outcome, setOutcome] = useState(null);
+  const [post, setPost] = useState(null);
+  if (!b) return html`<${NotFound} what="Blocco" />`;
+  const d = data(), ov = pathOverview(d);
+  const c = COMP_BY_ID[b.comp];
+  const st = blockStats(b, d, ov.ev);
+  const lv = blockLevel(b);
+  const sel = outcome || st.recommend;
+  const weeks = Math.max(1, Math.ceil((daysBetween(b.start, todayISO()) + 1) / 7));
+  const options = [
+    { id: 'ok', t: 'Passa al prossimo focus', d: `${c.name} resta da tenere d’occhio: se nelle partite torna da sistemare, te lo segnalo.` },
+    { id: 'again', t: 'Altre 4 settimane', d: `Riparti dal livello ${lv} (${DRILL_LEVELS[lv - 1].name.toLowerCase()}) con lo stesso obiettivo.` },
+    { id: 'pausa', t: 'Mettilo in pausa', d: 'Lo riprendi più avanti e intanto scegli un altro focus.' },
+  ];
+  const done = () => {
+    closeBlock(b, sel, post);
+    if (sel === 'again') {
+      startBlock({ comp: b.comp, level: lv, goal: b.goal, ifthen: b.ifthen });
+      toast(`Altre 4 settimane su ${c.name}`);
+      nav.pop();
+    } else {
+      toast('Blocco chiuso');
+      nav.replace({ type: 'blockStart' });
+    }
+  };
+  return html`<${Sheet} title="Chiudi il blocco" foot=${html`<button class="btn btn-primary block" type="button" onClick=${done}>${sel === 'again' ? 'Riparti con altre 4 settimane' : 'Chiudi il blocco'}</button>`}>
+    <div class="eyebrow" style="color:var(--accent-ink)">Dal ${fmtShort(b.start)} a oggi · ${weeks} ${weeks === 1 ? 'settimana' : 'settimane'}</div>
+    <h1 class="sheet-h1">${c.name}</h1>
+    <p class="muted" style="margin:6px 0 16px">Obiettivo: ${b.goal}</p>
+    <div class="card evid">
+      <div class="k-lbl">In partita</div>
+      ${st.ests.length ? html`<${EstRow} items=${st.ests} note=${`${st.ests.length} ${st.ests.length === 1 ? 'partita' : 'partite'}, su 10`} />` : html`<p>Nessuna stima registrata nelle partite del blocco.</p>`}
+      ${st.g || st.bad ? html`<p>Nei racconti: ${st.g} ${st.g === 1 ? 'volta' : 'volte'} bene, ${st.bad} da sistemare.</p>` : null}
+      <div class="k-lbl" style="margin-top:6px">In lezione</div>
+      <p>${st.lessons.length ? `${st.lessons.length} ${st.lessons.length === 1 ? 'lezione' : 'lezioni'} con l’esercizio del blocco. ` : 'Nessuna lezione con l’esercizio del blocco. '}Livello ${b.level} all’inizio, ${lv} adesso.</p>
+    </div>
+    <details class="more"><summary><span>Prova finale<small>${b.test && isNum(b.test.pre) ? `All’inizio: ${b.test.pre} su 10` : 'Facoltativa'}</small></span></summary>
+      <div class="more-body"><p class="body" style="font-size:15px">${c.test}</p>
+        <div class="field"><div class="lbl">Risultato su 10</div><${Stepper} id="bpost" value=${post} max=${10} start=${5} onChange=${setPost} /></div></div></details>
+    <div class="form-sec">Come prosegui</div>
+    <p class="muted" style="font-size:14.5px;margin-bottom:10px">${st.why}</p>
+    <div class="stack">${options.map(o => html`<button key=${o.id} type="button" class=${'pick' + (sel === o.id ? ' on' : '')} aria-pressed=${sel === o.id} onClick=${() => setOutcome(o.id)}>
+      <span class="pick-t"><b>${o.t}</b>${o.id === st.recommend ? html`<span class="tag tag-lesson">Consigliato</span>` : null}</span><small>${o.d}</small></button>`)}</div>
+  <//>`;
+}
+
+/* ---------- il metodo e le fonti ---------- */
+const SRC = {
+  mac: ['Macnamara, Moreau e Hambrick (2016), Perspectives on Psychological Science', 'https://journals.sagepub.com/doi/10.1177/1745691616635591'],
+  gl: ['Guadagnoli e Lee (2004), Journal of Motor Behavior', 'https://doi.org/10.3200/JMBR.36.2.212-224'],
+  pin: ['Pinder, Davids, Renshaw e Araújo (2011), Journal of Sport and Exercise Psychology', 'https://eprints.qut.edu.au/47250/'],
+  conde: ['Conde-Ripoll e colleghi (2025), Frontiers in Sports and Active Living', 'https://www.frontiersin.org/journals/sports-and-active-living/articles/10.3389/fspor.2025.1505817/full'],
+  ci: ['Czyż, Wójcik, Solarská e Kiper (2024), Scientific Reports', 'https://www.nature.com/articles/s41598-024-65753-3'],
+  wil: ['Williamson e colleghi (2022), International Review of Sport and Exercise Psychology', 'https://www.tandfonline.com/doi/full/10.1080/1750984X.2022.2116723'],
+  gol: ['Gollwitzer e Sheeran (2006), Advances in Experimental Social Psychology', 'https://doi.org/10.1016/S0065-2601(06)38002-1'],
+  zk: ['Kitsantas (1997), sintesi degli studi con Zimmerman sul lancio delle freccette', 'https://files.eric.ed.gov/fulltext/ED411233.pdf'],
+  sb: ['Soderstrom e Bjork (2015), Perspectives on Psychological Science', 'https://journals.sagepub.com/doi/abs/10.1177/1745691615569000'],
+  sim: ['Simonsmeier e colleghi (2021), International Review of Sport and Exercise Psychology', 'https://www.tandfonline.com/doi/full/10.1080/1750984X.2020.1780627'],
+  mck1: ['McKay e colleghi, pratica autocontrollata (International Review of Sport and Exercise Psychology)', 'https://www.tandfonline.com/doi/full/10.1080/1750984X.2023.2207255'],
+  mck2: ['McKay e colleghi, focus esterno (preprint 2024, SportRxiv)', 'https://sportrxiv.org/index.php/server/preprint/view/304'],
+  padel: ['Martín-Miguel e colleghi (2023), Journal of Human Kinetics', 'https://jhk.termedia.pl/Performance-Analysis-in-Padel-A-Systematic-Review,168640,0,2.html'],
+};
+const METHOD = [
+  { h: 'Un focus alla volta', src: ['mac'],
+    p: 'La pratica deliberata è allenamento mirato a un punto debole preciso, al limite delle tue capacità, con un riscontro su come va. Nello sport spiega circa il 18% delle differenze di prestazione tra atleti: conta, insieme al volume di gioco, al fisico e a molto altro.',
+    app: 'Lavori su una competenza per quattro settimane: circa quattro lezioni e otto partite, abbastanza per vedere se passa in partita.' },
+  { h: 'La difficoltà giusta', src: ['gl'],
+    p: 'Si impara di più quando l’esercizio è impegnativo al punto giusto per il tuo livello. Se è troppo facile insegna poco, se è troppo difficile il gesto non si costruisce.',
+    app: 'Ogni competenza ha quattro livelli di esercizio. Dopo ogni lezione segni se è stato facile, giusto o difficile e il livello si adatta. Le soglie, 8 su 10 per salire e meno di 5 per scendere, sono una regola pratica.' },
+  { h: 'Allenarsi come si gioca', src: ['pin', 'conde'],
+    p: 'Gli esercizi passano meglio alla partita quando contengono quello che c’è in partita: un avversario vero, una scelta da fare, un punteggio. Nel padel, l’allenamento a punteggio e sotto pressione riproduce da vicino i numeri della competizione.',
+    app: 'I livelli 3 e 4 usano palla viva e punti con una regola che premia il tuo focus.' },
+  { h: 'Variare, senza esagerare', src: ['ci'],
+    p: 'Mescolare esercizi diversi aiuta la memoria a lungo termine negli studi di laboratorio, ma negli allenamenti sportivi veri l’effetto misurato è quasi nullo.',
+    app: 'La variazione entra dal livello 2, quando il gesto regge.' },
+  { h: 'Obiettivi di processo e piani «se… allora…»', src: ['wil', 'gol'],
+    p: 'Gli obiettivi su cosa fai migliorano la prestazione più di quelli sul risultato. I piani «se succede questo, faccio quello» hanno un effetto medio-grande sul raggiungimento degli obiettivi.',
+    app: 'Ogni blocco ha un obiettivo di processo e un piano che diventa l’intenzione della partita.' },
+  { h: 'Contare aiuta', src: ['zk'],
+    p: 'Negli studi di Zimmerman e Kitsantas chi annotava i propri tentativi imparava meglio e attribuiva gli errori alla strategia da cambiare, cosa che teneva alta la motivazione.',
+    app: 'Dopo ogni partita del blocco stimi quante volte su 10 ti è riuscito.' },
+  { h: 'Si misura in partita, nel tempo', src: ['sb'],
+    p: 'Quello che riesce in lezione è la prestazione del momento. L’apprendimento si vede giorni dopo e in condizioni diverse, e a volte gli esercizi che sembrano andare peggio sono quelli che insegnano di più.',
+    app: 'Una competenza diventa solida solo con prove dalle partite distribuite su almeno tre settimane. Se dopo torna da sistemare, te lo segnalo.' },
+  { h: 'Immaginare la situazione', src: ['sim'],
+    p: 'L’allenamento con l’immaginazione mostra effetti positivi sulla prestazione sportiva, anche se molti studi sono piccoli.',
+    app: 'Facoltativo: prima della partita, due minuti a immaginare la situazione del tuo piano e la tua risposta.' },
+  { h: 'Cosa ho lasciato fuori', src: ['mck2', 'mck1'],
+    p: 'Due consigli molto diffusi, concentrarsi sull’effetto del colpo più che sul corpo e lasciar scegliere all’allievo come esercitarsi, risultano avere effetti piccoli o nulli quando si corregge la tendenza a pubblicare soprattutto i risultati positivi.',
+    app: 'Le parole chiave restano perché ti ricordano il piano; il percorso si regge sulle prove dalle partite.' },
+  { h: 'Cosa dicono i dati del padel', src: ['padel'],
+    p: 'Nel padel professionistico circa otto punti su dieci si vincono a rete, il lob è il colpo principale per riprenderla e quasi metà dei punti finisce con un errore gratuito.',
+    app: 'Per questo la prima tappa punta a regalare meno punti e la seconda a prendere e tenere la rete.' },
+];
+function MethodView() {
+  return html`<${Sheet} title="Come funziona">
+    <article class="art">
+      <div class="eb"><span>Il percorso</span></div>
+      <h1>Il metodo</h1>
+      <p class="lede">Il percorso mette insieme le indicazioni più solide degli studi sull’apprendimento motorio, adattate a una settimana con una lezione e due partite.</p>
+      <ol class="steps method-loop">
+        <li>Scegli una competenza della tua tappa: l’app ti propone quella che pesa di più, guardando le tue partite.</li>
+        <li>Per quattro settimane, in lezione fai l’esercizio del tuo livello e chiedi al maestro proprio quello.</li>
+        <li>In partita giochi con il piano «se… allora…» e dopo stimi quante volte su 10 ti è riuscito.</li>
+        <li>A fine blocco guardi le prove e decidi: prossimo focus, altre quattro settimane o pausa.</li>
+      </ol>
+      ${METHOD.map(m => html`<section class="method" key=${m.h}>
+        <h2>${m.h}</h2>
+        <p class="body">${m.p}</p>
+        <p class="method-app"><b>Nell’app:</b> ${m.app}</p>
+        <p class="method-src">${m.src.map((k, i) => html`<a key=${k} href=${SRC[k][1]} target="_blank" rel="noopener">${SRC[k][0]}</a>${i < m.src.length - 1 ? ' · ' : ''}`)}</p>
+      </section>`)}
+      <h2>I tempi</h2>
+      <p class="body">Nessuno studio dice quanto serve a un amatore per ogni tappa. Con una lezione e due partite a settimana conta su uno o due blocchi per competenza: è una stima. Ci saranno settimane in cui sembra fermo tutto, ed è normale: i miglioramenti nei gesti complessi arrivano a scalini.</p>
+    </article>
+  <//>`;
+}
+
 /* ---- app.js ---- */
 /* ================= APP ================= */
 const SHEETS = {
   add: AddMenu, lessonForm: LessonForm, matchForm: MatchForm, saved: Saved, entry: EntryView,
   pointEditor: PointEditor, point: PointView, card: CardView, cardForm: CardForm, aiCards: AiCards,
   category: CategoryView, rules: RulesView, review: Review, assessment: Assessment, intention: Intention, settings: Settings,
-  relay: Relay,
+  relay: Relay, comp: CompView, blockStart: BlockStart, blockClose: BlockClose, method: MethodView,
 };
 const TABS = ['oggi', 'diario', 'ripasso', 'progressi'];
 
