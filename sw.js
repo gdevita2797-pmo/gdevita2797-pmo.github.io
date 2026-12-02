@@ -1,7 +1,7 @@
 /* Padel Lab · service worker: l'app si apre anche senza connessione.
    Pagina: prima la rete (così gli aggiornamenti arrivano), se non risponde entro 4 secondi la copia salvata.
    Icone e manifest: prima la copia salvata. I dati del diario non passano di qui: restano nel telefono. */
-const CACHE = 'padel-lab-4.0-a0bdb8610f';
+const CACHE = 'padel-lab-4.1-1e8d949042';
 const SHELL = ['./', './index.html', './manifest.webmanifest', './icon-180.png', './icon-192.png', './icon-512.png'];
 
 self.addEventListener('install', event => {
